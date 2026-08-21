@@ -1,4 +1,4 @@
-Aug 19, 2026 2:09:24 PM ai.glog.inventory.ComponentResolver resolve
+Aug 21, 2026 10:59:28 AM ai.glog.inventory.ComponentResolver resolve
 INFO: Resolved component_uuid=e496863b-860b-4d63-abcb-48d1e38a99d2 status=pending is_new=false
-Aug 19, 2026 2:09:46 PM ai.glog.execute.GlogTriage uploadSbomsToSca
+Aug 21, 2026 10:59:50 AM ai.glog.execute.GlogTriage uploadSbomsToSca
 INFO: SBOM upload skipped: no CycloneDX SBOM found in /tmp/glog-src/dvna-temp-fork/.glog or /app/.glog
