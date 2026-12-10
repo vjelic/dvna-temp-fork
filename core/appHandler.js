@@ -1,14 +1,16 @@
 var db = require('../models')
 var bCrypt = require('bcrypt')
 const exec = require('child_process').exec;
+const execFile = require('child_process').execFile;
 var mathjs = require('mathjs')
 var libxmljs = require("libxmljs");
 var serialize = require("node-serialize")
 const Op = db.Sequelize.Op
 
 module.exports.userSearch = function (req, res) {
-	var query = "SELECT name,id FROM Users WHERE login='" + req.body.login + "'";
+	var query = "SELECT name,id FROM Users WHERE login=:login";
 	db.sequelize.query(query, {
+		replacements: { login: req.body.login },
 		model: db.User
 	}).then(user => {
 		if (user.length) {
@@ -36,7 +38,7 @@ module.exports.userSearch = function (req, res) {
 }
 
 module.exports.ping = function (req, res) {
-	exec('ping -c 2 ' + req.body.address, function (err, stdout, stderr) {
+	execFile('ping', ['-c', '2', req.body.address], function (err, stdout, stderr) {
 		output = stdout + stderr
 		res.render('app/ping', {
 			output: output
@@ -103,6 +105,11 @@ module.exports.modifyProduct = function (req, res) {
 module.exports.modifyProductSubmit = function (req, res) {
 	if (!req.body.id || req.body.id == '') {
 		req.body.id = 0
+	}
+	if (req.user.role != 'admin') {
+		req.flash('danger', 'Unauthorized access')
+		res.redirect('/app/products')
+		return
 	}
 	db.Product.find({
 		where: {
