@@ -1,4 +1,48 @@
-Aug 21, 2026 10:59:28 AM ai.glog.inventory.ComponentResolver resolve
-INFO: Resolved component_uuid=e496863b-860b-4d63-abcb-48d1e38a99d2 status=pending is_new=false
-Aug 21, 2026 10:59:50 AM ai.glog.execute.GlogTriage uploadSbomsToSca
-INFO: SBOM upload skipped: no CycloneDX SBOM found in /tmp/glog-src/dvna-temp-fork/.glog or /app/.glog
+Dec 10, 2026 2:15:09 PM ai.glog.d.e a
+WARNING: Failed to build CPG for language 'secrets'. Falling back to non-CPG triage for this language.
+java.lang.IllegalArgumentException: glog-graph: unsupported language 'secrets'
+	at ai.glog.b.b.a(SourceFile:207)
+	at ai.glog.b.a.a(SourceFile)
+	at ai.glog.d.e.a(SourceFile:296)
+	at ai.glog.GlogCommandLine.main(SourceFile:154)
+
+Dec 10, 2026 2:15:09 PM ai.glog.d.e a
+INFO: Glog: deduplicated findings for 'secrets': 0 same-scanner group(s) folding 0 finding(s), 0 cross-scanner group(s) folding 0 finding(s) (0 family candidate(s), 0 outside any resolvable function).
+Dec 10, 2026 2:15:09 PM ai.glog.d.e a
+WARNING: Failed to build CPG for language 'javascript'. Falling back to non-CPG triage for this language.
+com.typesafe.config.ConfigException$Missing: merge of system properties,application.conf @ jar:file:/opt/glog/glog-resolver-jar-with-dependencies.jar!/application.conf: 1: No configuration setting found for key 'jssrc2cpg'
+	at com.typesafe.config.impl.SimpleConfig.findKeyOrNull(SourceFile:157)
+	at com.typesafe.config.impl.SimpleConfig.findKey(SourceFile:150)
+	at com.typesafe.config.impl.SimpleConfig.findOrNull(SourceFile:177)
+	at com.typesafe.config.impl.SimpleConfig.find(SourceFile:189)
+	at com.typesafe.config.impl.SimpleConfig.find(SourceFile:194)
+	at com.typesafe.config.impl.SimpleConfig.getString(SourceFile:251)
+	at io.joern.x2cpg.astgen.AstGenRunner.astGenCommand$lzyINIT1(SourceFile:188)
+	at io.joern.x2cpg.astgen.AstGenRunner.astGenCommand(SourceFile:186)
+	at io.joern.jssrc2cpg.utils.AstGenRunner.processEjsFiles(SourceFile:246)
+	at io.joern.jssrc2cpg.utils.AstGenRunner.ejsFiles(SourceFile:277)
+	at io.joern.jssrc2cpg.utils.AstGenRunner.runAstGenNative(SourceFile:307)
+	at io.joern.jssrc2cpg.utils.AstGenRunner.execute(SourceFile:325)
+	at io.joern.jssrc2cpg.JsSrc2Cpg.createCpg$$anonfun$1$$anonfun$1(SourceFile:27)
+	at scala.runtime.function.JProcedure1.apply(SourceFile:15)
+	at scala.runtime.function.JProcedure1.apply(SourceFile:10)
+	at io.shiftleft.semanticcpg.utils.FileUtil$.usingTemporaryDirectory(SourceFile:36)
+	at io.joern.jssrc2cpg.JsSrc2Cpg.createCpg$$anonfun$1(SourceFile:25)
+	at scala.runtime.function.JProcedure2.apply(SourceFile:15)
+	at scala.runtime.function.JProcedure2.apply(SourceFile:10)
+	at io.joern.x2cpg.X2Cpg$.withNewEmptyCpg$$anonfun$1$$anonfun$1(SourceFile:362)
+	at io.joern.x2cpg.X2Cpg$.$anonfun$adapted$1(SourceFile:363)
+	at scala.util.Try$.apply(SourceFile:195)
+	at io.joern.x2cpg.X2Cpg$.withNewEmptyCpg$$anonfun$1(SourceFile:363)
+	at scala.util.Try$.apply(SourceFile:195)
+	at io.joern.x2cpg.X2Cpg$.withNewEmptyCpg(SourceFile:369)
+	at io.joern.jssrc2cpg.JsSrc2Cpg.createCpg(SourceFile:24)
+	at ai.glog.b.b.a(SourceFile:178)
+	at ai.glog.b.a.a(SourceFile)
+	at ai.glog.d.e.a(SourceFile:296)
+	at ai.glog.GlogCommandLine.main(SourceFile:154)
+
+Dec 10, 2026 2:15:09 PM ai.glog.d.e a
+INFO: Glog: deduplicated findings for 'javascript': 0 same-scanner group(s) folding 0 finding(s), 0 cross-scanner group(s) folding 0 finding(s) (0 family candidate(s), 16 outside any resolvable function).
+Dec 10, 2026 2:15:10 PM ai.glog.e.a a
+INFO: Resolved component_uuid=e496863b-860b-4d63-abcb-48d1e38a99d2 status=approved is_new=false
