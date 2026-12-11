@@ -19,8 +19,9 @@ module.exports.isNotAuthenticated = function (req, res, next) {
 module.exports.forgotPw = function (req, res) {
 	if (req.body.login) {
 		db.User.find({
+			attributes: ['id', 'login'],
 			where: {
-				'login': req.body.login
+				'login': String(req.body.login)
 			}
 		}).then(user => {
 			if (user) {
@@ -31,6 +32,10 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -41,12 +46,13 @@ module.exports.forgotPw = function (req, res) {
 module.exports.resetPw = function (req, res) {
 	if (req.query.login) {
 		db.User.find({
+			attributes: ['id', 'login'],
 			where: {
-				'login': req.query.login
+				'login': String(req.query.login)
 			}
 		}).then(user => {
 			if (user) {
-				if (req.query.token == md5(req.query.login)) {
+				if (req.query.token == md5(String(req.query.login))) {
 					res.render('resetpw', {
 						login: req.query.login,
 						token: req.query.token
@@ -59,6 +65,10 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -71,7 +81,7 @@ module.exports.resetPwSubmit = function (req, res) {
 		if (req.body.password == req.body.cpassword) {
 			db.User.find({
 				where: {
-					'login': req.body.login
+					'login': typeof req.body.login === 'string' ? req.body.login : ''
 				}
 			}).then(user => {
 				if (user) {
@@ -80,6 +90,10 @@ module.exports.resetPwSubmit = function (req, res) {
 						user.save().then(function () {
 							req.flash('success', "Passowrd successfully reset")
 							res.redirect('/login')
+						}).catch(err => {
+							console.error(err)
+							req.flash('danger', "An error occurred")
+							res.redirect('/forgotpw')
 						})
 					} else {
 						req.flash('danger', "Invalid reset token")
@@ -89,6 +103,10 @@ module.exports.resetPwSubmit = function (req, res) {
 					req.flash('danger', "Invalid login username")
 					res.redirect('/forgotpw')
 				}
+			}).catch(err => {
+				console.error(err)
+				req.flash('danger', "An error occurred")
+				res.redirect('/forgotpw')
 			})
 		} else {
 			req.flash('danger', "Passowords do not match")
