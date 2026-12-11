@@ -32,13 +32,19 @@
             <h3><%=vuln_title%></h3>
 
             <h4>Scenario</h4>
+            <% if (String(vuln_scenario).match(/^[a-z0-9_]+\/(scenario|description|reference)$/)) { %>
             <%- include(vuln_scenario) %>
+            <% } %>
 
             <h4>Overview</h4>
+            <% if (String(vuln_description).match(/^[a-z0-9_]+\/(scenario|description|reference)$/)) { %>
             <%- include(vuln_description) %>
+            <% } %>
 
             <h4>Reference</h4>
+            <% if (String(vuln_reference).match(/^[a-z0-9_]+\/(scenario|description|reference)$/)) { %>
             <%- include(vuln_reference) %>
+            <% } %>
         </div>
     </div>
 
