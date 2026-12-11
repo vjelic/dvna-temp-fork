@@ -7,10 +7,21 @@ var morgan = require('morgan')
 const fileUpload = require('express-fileupload');
 var config = require('./config/server')
 
+if (!process.env.SESSION_SECRET) {
+  throw new Error('Missing required environment variable: SESSION_SECRET')
+}
+
 //Initialize Express
 var app = express()
+app.disable('x-powered-by')
 require('./core/passport')(passport)
 app.use(express.static('public'))
+app.use(function (req, res, next) {
+  res.setHeader('X-Frame-Options', 'SAMEORIGIN')
+  res.setHeader('X-Content-Type-Options', 'nosniff')
+  res.setHeader('X-XSS-Protection', '1; mode=block')
+  next()
+})
 app.set('view engine','ejs')
 app.use(morgan('tiny'))
 app.use(bodyParser.urlencoded({ extended: false }))
@@ -21,10 +32,10 @@ app.use(fileUpload());
 
 // Intialize Session
 app.use(session({
-  secret: 'keyboard cat',
+  secret: process.env.SESSION_SECRET,
   resave: true,
   saveUninitialized: true,
-  cookie: { secure: false }
+  cookie: { secure: process.env.NODE_ENV === 'production', httpOnly: true }
 }))
 
 // Initialize Passport
