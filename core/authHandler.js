@@ -20,7 +20,7 @@ module.exports.forgotPw = function (req, res) {
 	if (req.body.login) {
 		db.User.find({
 			where: {
-				'login': req.body.login
+				'login': String(req.body.login)
 			}
 		}).then(user => {
 			if (user) {
@@ -31,6 +31,9 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			res.status(500).send('An error occurred')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -40,15 +43,17 @@ module.exports.forgotPw = function (req, res) {
 
 module.exports.resetPw = function (req, res) {
 	if (req.query.login) {
+		var login = String(req.query.login)
 		db.User.find({
+			attributes: ['id', 'login'],
 			where: {
-				'login': req.query.login
+				'login': login
 			}
 		}).then(user => {
 			if (user) {
-				if (req.query.token == md5(req.query.login)) {
+				if (req.query.token == md5(login)) {
 					res.render('resetpw', {
-						login: req.query.login,
+						login: login,
 						token: req.query.token
 					})
 				} else {
@@ -59,6 +64,9 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			res.status(500).send('An error occurred')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -70,11 +78,17 @@ module.exports.resetPwSubmit = function (req, res) {
 	if (req.body.password && req.body.cpassword && req.body.login && req.body.token) {
 		if (req.body.password == req.body.cpassword) {
 			db.User.find({
+				attributes: ['id', 'login', 'password'],
 				where: {
 					'login': req.body.login
 				}
 			}).then(user => {
 				if (user) {
+					if (!(req.isAuthenticated() && req.user && String(req.user.login) === String(req.body.login) && String(req.user.id) === String(user.id))) {
+						req.flash('danger', "You must be logged in as this user to reset their password")
+						res.redirect('/login')
+						return
+					}
 					if (req.body.token == md5(req.body.login)) {
 						user.password = bCrypt.hashSync(req.body.password, bCrypt.genSaltSync(10), null)
 						user.save().then(function () {
