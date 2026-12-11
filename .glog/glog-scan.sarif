@@ -909,6 +909,951 @@
               }
             },
             {
+              "id": "CVE-2024-21507/pkg:npm/mysql2@1.7.0",
+              "name": "CVE-2024-21507 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "CVE-2024-21507 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "mysql2 cache poisoning vulnerability"
+              },
+              "help": {
+                "text": "- Description: mysql2 cache poisoning vulnerability\n- Advisory:\n  - Vulnerability: CVE-2024-21507\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.9.3 to resolve CVE-2024-21507 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: mysql2 cache poisoning vulnerability\n- Advisory:\n  - Vulnerability: `CVE-2024-21507`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.3 to resolve CVE-2024-21507 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2024-21507",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-21508/pkg:npm/mysql2@1.7.0",
+              "name": "CVE-2024-21508 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "CVE-2024-21508 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "mysql2 Remote Code Execution (RCE) via the readCodeFor function"
+              },
+              "help": {
+                "text": "- Description: mysql2 Remote Code Execution (RCE) via the readCodeFor function\n- Advisory:\n  - Vulnerability: CVE-2024-21508\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21508 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: mysql2 Remote Code Execution (RCE) via the readCodeFor function\n- Advisory:\n  - Vulnerability: `CVE-2024-21508`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21508 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2024-21508",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-21509/pkg:npm/mysql2@1.7.0",
+              "name": "CVE-2024-21509 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "CVE-2024-21509 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "mysql2 vulnerable to Prototype Poisoning"
+              },
+              "help": {
+                "text": "- Description: mysql2 vulnerable to Prototype Poisoning\n- Advisory:\n  - Vulnerability: CVE-2024-21509\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21509 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: mysql2 vulnerable to Prototype Poisoning\n- Advisory:\n  - Vulnerability: `CVE-2024-21509`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21509 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2024-21509",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-21511/pkg:npm/mysql2@1.7.0",
+              "name": "CVE-2024-21511 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "CVE-2024-21511 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "MySQL2 for Node Arbitrary Code Injection"
+              },
+              "help": {
+                "text": "- Description: MySQL2 for Node Arbitrary Code Injection\n- Advisory:\n  - Vulnerability: CVE-2024-21511\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.9.7 to resolve CVE-2024-21511 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: MySQL2 for Node Arbitrary Code Injection\n- Advisory:\n  - Vulnerability: `CVE-2024-21511`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.7 to resolve CVE-2024-21511 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2024-21511",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-21512/pkg:npm/mysql2@1.7.0",
+              "name": "CVE-2024-21512 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "CVE-2024-21512 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "mysql2 vulnerable to Prototype Pollution"
+              },
+              "help": {
+                "text": "- Description: mysql2 vulnerable to Prototype Pollution\n- Advisory:\n  - Vulnerability: CVE-2024-21512\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.9.8 to resolve CVE-2024-21512 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: mysql2 vulnerable to Prototype Pollution\n- Advisory:\n  - Vulnerability: `CVE-2024-21512`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.8 to resolve CVE-2024-21512 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2024-21512",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-28863/pkg:npm/tar@2.2.2",
+              "name": "CVE-2024-28863 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2024-28863 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2024-28863 in pkg:npm/tar@2.2.2: Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2. Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2024-28863 in pkg:npm/tar@2.2.2: Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2. Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2024-28863\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2024-28863 in pkg:npm/tar@2.2.2: Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2. Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2024-28863`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2024-28863",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-33883/pkg:npm/ejs@2.7.4",
+              "name": "CVE-2024-33883 in pkg:npm/ejs@2.7.4",
+              "shortDescription": {
+                "text": "CVE-2024-33883 in pkg:npm/ejs@2.7.4"
+              },
+              "fullDescription": {
+                "text": "ejs lacks certain pollution protection"
+              },
+              "help": {
+                "text": "- Description: ejs lacks certain pollution protection\n- Advisory:\n  - Vulnerability: CVE-2024-33883\n  - Component: pkg:npm/ejs@2.7.4\n- Mitigation: Update to version 3.1.10.",
+                "markdown": "- Description: ejs lacks certain pollution protection\n- Advisory:\n  - Vulnerability: `CVE-2024-33883`\n  - Component: `pkg:npm/ejs@2.7.4`\n- Mitigation: Update to version 3.1.10."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2024-33883",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-34391/pkg:npm/libxmljs@0.19.10",
+              "name": "CVE-2024-34391 in pkg:npm/libxmljs@0.19.10",
+              "shortDescription": {
+                "text": "CVE-2024-34391 in pkg:npm/libxmljs@0.19.10"
+              },
+              "fullDescription": {
+                "text": "libxmljs vulnerable to type confusion when parsing specially crafted XML"
+              },
+              "help": {
+                "text": "- Description: libxmljs vulnerable to type confusion when parsing specially crafted XML\n- Advisory:\n  - Vulnerability: CVE-2024-34391\n  - Component: pkg:npm/libxmljs@0.19.10",
+                "markdown": "- Description: libxmljs vulnerable to type confusion when parsing specially crafted XML\n- Advisory:\n  - Vulnerability: `CVE-2024-34391`\n  - Component: `pkg:npm/libxmljs@0.19.10`"
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2024-34391",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2024-47764/pkg:npm/cookie@0.4.0",
+              "name": "CVE-2024-47764 in pkg:npm/cookie@0.4.0",
+              "shortDescription": {
+                "text": "CVE-2024-47764 in pkg:npm/cookie@0.4.0"
+              },
+              "fullDescription": {
+                "text": "cookie accepts cookie name, path, and domain with out of bounds characters"
+              },
+              "help": {
+                "text": "- Description: cookie accepts cookie name, path, and domain with out of bounds characters\n- Advisory:\n  - Vulnerability: CVE-2024-47764\n  - Component: pkg:npm/cookie@0.4.0\n- Mitigation: Update to version 0.7.0.",
+                "markdown": "- Description: cookie accepts cookie name, path, and domain with out of bounds characters\n- Advisory:\n  - Vulnerability: `CVE-2024-47764`\n  - Component: `pkg:npm/cookie@0.4.0`\n- Mitigation: Update to version 0.7.0."
+              },
+              "properties": {
+                "security-severity": "3.0",
+                "tags": [
+                  "CVE-2024-47764",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2025-12758/pkg:npm/validator@10.11.0",
+              "name": "CVE-2025-12758 in pkg:npm/validator@10.11.0",
+              "shortDescription": {
+                "text": "CVE-2025-12758 in pkg:npm/validator@10.11.0"
+              },
+              "fullDescription": {
+                "text": "Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements"
+              },
+              "help": {
+                "text": "- Description: Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements\n- Advisory:\n  - Vulnerability: CVE-2025-12758\n  - Component: pkg:npm/validator@10.11.0\n- Mitigation: Update to version 13.15.22.",
+                "markdown": "- Description: Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements\n- Advisory:\n  - Vulnerability: `CVE-2025-12758`\n  - Component: `pkg:npm/validator@10.11.0`\n- Mitigation: Update to version 13.15.22."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2025-12758",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2025-15284/pkg:npm/qs@6.5.6",
+              "name": "CVE-2025-15284 in pkg:npm/qs@6.5.6",
+              "shortDescription": {
+                "text": "CVE-2025-15284 in pkg:npm/qs@6.5.6"
+              },
+              "fullDescription": {
+                "text": "qs&#39;s arrayLimit bypass in its bracket notation allows DoS via memory exhaustion"
+              },
+              "help": {
+                "text": "- Description: qs&#39;s arrayLimit bypass in its bracket notation allows DoS via memory exhaustion\n- Advisory:\n  - Vulnerability: CVE-2025-15284\n  - Component: pkg:npm/qs@6.5.6\n- Mitigation: Update to version 6.14.1 to resolve CVE-2025-15284 or update to version 6.16.0 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: qs&#39;s arrayLimit bypass in its bracket notation allows DoS via memory exhaustion\n- Advisory:\n  - Vulnerability: `CVE-2025-15284`\n  - Component: `pkg:npm/qs@6.5.6`\n- Mitigation: Update to version 6.14.1 to resolve CVE-2025-15284 or update to version 6.16.0 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2025-15284",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2025-56200/pkg:npm/validator@10.11.0",
+              "name": "CVE-2025-56200 in pkg:npm/validator@10.11.0",
+              "shortDescription": {
+                "text": "CVE-2025-56200 in pkg:npm/validator@10.11.0"
+              },
+              "fullDescription": {
+                "text": "validator.js has a URL validation bypass vulnerability in its isURL function"
+              },
+              "help": {
+                "text": "- Description: validator.js has a URL validation bypass vulnerability in its isURL function\n- Advisory:\n  - Vulnerability: CVE-2025-56200\n  - Component: pkg:npm/validator@10.11.0\n- Mitigation: Update to version 13.15.20 to resolve CVE-2025-56200 or update to version 13.15.22 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: validator.js has a URL validation bypass vulnerability in its isURL function\n- Advisory:\n  - Vulnerability: `CVE-2025-56200`\n  - Component: `pkg:npm/validator@10.11.0`\n- Mitigation: Update to version 13.15.20 to resolve CVE-2025-56200 or update to version 13.15.22 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2025-56200",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2025-7783/pkg:npm/form-data@2.3.3",
+              "name": "CVE-2025-7783 in pkg:npm/form-data@2.3.3",
+              "shortDescription": {
+                "text": "CVE-2025-7783 in pkg:npm/form-data@2.3.3"
+              },
+              "fullDescription": {
+                "text": "form-data uses unsafe random function in form-data for choosing boundary"
+              },
+              "help": {
+                "text": "- Description: form-data uses unsafe random function in form-data for choosing boundary\n- Advisory:\n  - Vulnerability: CVE-2025-7783\n  - Component: pkg:npm/form-data@2.3.3\n- Mitigation: Update to version 2.5.4 to resolve CVE-2025-7783 or update to version 2.5.6 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: form-data uses unsafe random function in form-data for choosing boundary\n- Advisory:\n  - Vulnerability: `CVE-2025-7783`\n  - Component: `pkg:npm/form-data@2.3.3`\n- Mitigation: Update to version 2.5.4 to resolve CVE-2025-7783 or update to version 2.5.6 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2025-7783",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-12143/pkg:npm/form-data@2.3.3",
+              "name": "CVE-2026-12143 in pkg:npm/form-data@2.3.3",
+              "shortDescription": {
+                "text": "CVE-2026-12143 in pkg:npm/form-data@2.3.3"
+              },
+              "fullDescription": {
+                "text": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames"
+              },
+              "help": {
+                "text": "- Description: form-data: CRLF injection in form-data via unescaped multipart field names and filenames\n- Advisory:\n  - Vulnerability: CVE-2026-12143\n  - Component: pkg:npm/form-data@2.3.3\n- Mitigation: Update to version 2.5.6.",
+                "markdown": "- Description: form-data: CRLF injection in form-data via unescaped multipart field names and filenames\n- Advisory:\n  - Vulnerability: `CVE-2026-12143`\n  - Component: `pkg:npm/form-data@2.3.3`\n- Mitigation: Update to version 2.5.6."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-12143",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140118/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140118 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140118 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140118 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140118 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140118\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140118 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140118`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140118",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140119/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140119 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140119 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140119 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140119 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140119\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140119 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140119`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140119",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140229/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140229 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140229 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140229 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140229 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140229\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140229 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140229`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140229",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140230/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140230 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140230 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140230 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140230 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140230\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140230 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140230`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140230",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140231/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140231 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140231 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound"
+              },
+              "help": {
+                "text": "- Description: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound\n- Advisory:\n  - Vulnerability: CVE-2026-140231\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140231 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound\n- Advisory:\n  - Vulnerability: `CVE-2026-140231`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140231 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140231",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140234/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140234 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140234 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes"
+              },
+              "help": {
+                "text": "- Description: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes\n- Advisory:\n  - Vulnerability: CVE-2026-140234\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140234 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes\n- Advisory:\n  - Vulnerability: `CVE-2026-140234`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140234 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140234",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140236/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140236 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140236 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies"
+              },
+              "help": {
+                "text": "- Description: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies\n- Advisory:\n  - Vulnerability: CVE-2026-140236\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140236 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies\n- Advisory:\n  - Vulnerability: `CVE-2026-140236`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140236 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140236",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140238/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140238 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140238 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140238 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140238 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140238\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140238 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140238`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140238",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140239/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140239 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140239 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140239 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140239 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140239\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140239 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140239`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140239",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140240/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140240 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140240 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping"
+              },
+              "help": {
+                "text": "- Description: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping\n- Advisory:\n  - Vulnerability: CVE-2026-140240\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.2.",
+                "markdown": "- Description: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping\n- Advisory:\n  - Vulnerability: `CVE-2026-140240`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.2."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140240",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140244/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140244 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140244 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140244 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140244 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140244\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140244 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140244`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140244",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140246/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140246 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140246 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140246 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140246 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140246\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140246 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140246`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140246",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140247/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-140247 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-140247 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-140247 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-140247 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-140247\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-140247 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-140247`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-140247",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-144291/pkg:npm/glob@7.2.3",
+              "name": "CVE-2026-144291 in pkg:npm/glob@7.2.3",
+              "shortDescription": {
+                "text": "CVE-2026-144291 in pkg:npm/glob@7.2.3"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-144291 in pkg:npm/glob@7.2.3: Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3. Update to version 14.0.6."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-144291 in pkg:npm/glob@7.2.3: Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3. Update to version 14.0.6.\n- Advisory:\n  - Vulnerability: CVE-2026-144291\n  - Component: pkg:npm/glob@7.2.3\n- Mitigation: Update to version 14.0.6.",
+                "markdown": "- Description: CVE-2026-144291 in pkg:npm/glob@7.2.3: Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3. Update to version 14.0.6.\n- Advisory:\n  - Vulnerability: `CVE-2026-144291`\n  - Component: `pkg:npm/glob@7.2.3`\n- Mitigation: Update to version 14.0.6."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-144291",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-23745/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-23745 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-23745 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-23745 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2. Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-23745 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2. Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-23745\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-23745 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2. Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-23745`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-23745",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-23950/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-23950 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-23950 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-23950 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2. Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-23950 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2. Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-23950\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-23950 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2. Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-23950`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-23950",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-24842/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-24842 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-24842 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-24842 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2. Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-24842 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2. Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-24842\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-24842 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2. Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-24842`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-24842",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-26960/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-26960 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-26960 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction"
+              },
+              "help": {
+                "text": "- Description: Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction\n- Advisory:\n  - Vulnerability: CVE-2026-26960\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.8 to resolve CVE-2026-26960 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction\n- Advisory:\n  - Vulnerability: `CVE-2026-26960`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.8 to resolve CVE-2026-26960 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-26960",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-29786/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-29786 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-29786 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "tar has Hardlink Path Traversal via Drive-Relative Linkpath"
+              },
+              "help": {
+                "text": "- Description: tar has Hardlink Path Traversal via Drive-Relative Linkpath\n- Advisory:\n  - Vulnerability: CVE-2026-29786\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.10 to resolve CVE-2026-29786 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: tar has Hardlink Path Traversal via Drive-Relative Linkpath\n- Advisory:\n  - Vulnerability: `CVE-2026-29786`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.10 to resolve CVE-2026-29786 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-29786",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-41907/pkg:npm/uuid@3.4.0",
+              "name": "CVE-2026-41907 in pkg:npm/uuid@3.4.0",
+              "shortDescription": {
+                "text": "CVE-2026-41907 in pkg:npm/uuid@3.4.0"
+              },
+              "fullDescription": {
+                "text": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided"
+              },
+              "help": {
+                "text": "- Description: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided\n- Advisory:\n  - Vulnerability: CVE-2026-41907\n  - Component: pkg:npm/uuid@3.4.0\n- Mitigation: Update to version 11.1.1.",
+                "markdown": "- Description: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided\n- Advisory:\n  - Vulnerability: `CVE-2026-41907`\n  - Component: `pkg:npm/uuid@3.4.0`\n- Mitigation: Update to version 11.1.1."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-41907",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-53655/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-53655 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-53655 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-53655 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2. Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-53655 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2. Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-53655\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-53655 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2. Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-53655`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-53655",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-59871/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-59871 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-59871 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Process crash via PAX numeric path type confusion"
+              },
+              "help": {
+                "text": "- Description: node-tar: Process crash via PAX numeric path type confusion\n- Advisory:\n  - Vulnerability: CVE-2026-59871\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59871 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Process crash via PAX numeric path type confusion\n- Advisory:\n  - Vulnerability: `CVE-2026-59871`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59871 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-59871",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-59873/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-59873 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-59873 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Decompression/parse DoS via unlimited input"
+              },
+              "help": {
+                "text": "- Description: node-tar: Decompression/parse DoS via unlimited input\n- Advisory:\n  - Vulnerability: CVE-2026-59873\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.19 to resolve CVE-2026-59873 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Decompression/parse DoS via unlimited input\n- Advisory:\n  - Vulnerability: `CVE-2026-59873`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.19 to resolve CVE-2026-59873 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-59873",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-59874/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-59874 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-59874 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "node-tar: Negative tar entry size causes infinite loop in archive replace"
+              },
+              "help": {
+                "text": "- Description: node-tar: Negative tar entry size causes infinite loop in archive replace\n- Advisory:\n  - Vulnerability: CVE-2026-59874\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59874 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: node-tar: Negative tar entry size causes infinite loop in archive replace\n- Advisory:\n  - Vulnerability: `CVE-2026-59874`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59874 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-59874",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-59875/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-59875 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-59875 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-59875 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2. Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-59875 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2. Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-59875\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-59875 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2. Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-59875`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-59875",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-69240/pkg:npm/sequelize@4.44.4",
+              "name": "CVE-2026-69240 in pkg:npm/sequelize@4.44.4",
+              "shortDescription": {
+                "text": "CVE-2026-69240 in pkg:npm/sequelize@4.44.4"
+              },
+              "fullDescription": {
+                "text": "Sequelize: SQL Injection (Oracle DB)"
+              },
+              "help": {
+                "text": "- Description: Sequelize: SQL Injection (Oracle DB)\n- Advisory:\n  - Vulnerability: CVE-2026-69240\n  - Component: pkg:npm/sequelize@4.44.4\n- Mitigation: Update to version 6.37.4.",
+                "markdown": "- Description: Sequelize: SQL Injection (Oracle DB)\n- Advisory:\n  - Vulnerability: `CVE-2026-69240`\n  - Component: `pkg:npm/sequelize@4.44.4`\n- Mitigation: Update to version 6.37.4."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-69240",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-73566/pkg:npm/tar@2.2.2",
+              "name": "CVE-2026-73566 in pkg:npm/tar@2.2.2",
+              "shortDescription": {
+                "text": "CVE-2026-73566 in pkg:npm/tar@2.2.2"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-73566 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2. Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-73566 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2. Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: CVE-2026-73566\n  - Component: pkg:npm/tar@2.2.2\n- Mitigation: Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: CVE-2026-73566 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2. Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package.\n- Advisory:\n  - Vulnerability: `CVE-2026-73566`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "CVE-2026-73566",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-82417/pkg:npm/qs@6.5.6",
+              "name": "CVE-2026-82417 in pkg:npm/qs@6.5.6",
+              "shortDescription": {
+                "text": "CVE-2026-82417 in pkg:npm/qs@6.5.6"
+              },
+              "fullDescription": {
+                "text": "CVE-2026-82417 in pkg:npm/qs@6.5.6: Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6. Update to version 6.16.0."
+              },
+              "help": {
+                "text": "- Description: CVE-2026-82417 in pkg:npm/qs@6.5.6: Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6. Update to version 6.16.0.\n- Advisory:\n  - Vulnerability: CVE-2026-82417\n  - Component: pkg:npm/qs@6.5.6\n- Mitigation: Update to version 6.16.0.",
+                "markdown": "- Description: CVE-2026-82417 in pkg:npm/qs@6.5.6: Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6. Update to version 6.16.0.\n- Advisory:\n  - Vulnerability: `CVE-2026-82417`\n  - Component: `pkg:npm/qs@6.5.6`\n- Mitigation: Update to version 6.16.0."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "CVE-2026-82417",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-3f6p-5ww8-9rcr/pkg:npm/mysql2@1.7.0",
+              "name": "GHSA-3f6p-5ww8-9rcr in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "GHSA-3f6p-5ww8-9rcr in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials"
+              },
+              "help": {
+                "text": "- Description: MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials\n- Advisory:\n  - Vulnerability: GHSA-3f6p-5ww8-9rcr\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.22.0 to resolve GHSA-3f6p-5ww8-9rcr or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+                "markdown": "- Description: MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials\n- Advisory:\n  - Vulnerability: `GHSA-3f6p-5ww8-9rcr`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.22.0 to resolve GHSA-3f6p-5ww8-9rcr or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+              },
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "GHSA-3f6p-5ww8-9rcr",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-q3w9-g74q-vp5f/pkg:npm/express-fileupload@0.4.0",
+              "name": "GHSA-q3w9-g74q-vp5f in pkg:npm/express-fileupload@0.4.0",
+              "shortDescription": {
+                "text": "GHSA-q3w9-g74q-vp5f in pkg:npm/express-fileupload@0.4.0"
+              },
+              "fullDescription": {
+                "text": "Denial of Service in express-fileupload"
+              },
+              "help": {
+                "text": "- Description: Denial of Service in express-fileupload\n- Advisory:\n  - Vulnerability: GHSA-q3w9-g74q-vp5f\n  - Component: pkg:npm/express-fileupload@0.4.0\n- Mitigation: Update to version 1.1.6-alpha.6.",
+                "markdown": "- Description: Denial of Service in express-fileupload\n- Advisory:\n  - Vulnerability: `GHSA-q3w9-g74q-vp5f`\n  - Component: `pkg:npm/express-fileupload@0.4.0`\n- Mitigation: Update to version 1.1.6-alpha.6."
+              },
+              "properties": {
+                "security-severity": "3.0",
+                "tags": [
+                  "GHSA-q3w9-g74q-vp5f",
+                  "security"
+                ]
+              }
+            },
+            {
+              "id": "GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0",
+              "name": "GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0",
+              "shortDescription": {
+                "text": "GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0"
+              },
+              "fullDescription": {
+                "text": "GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0: Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0. Update to version 3.23.1."
+              },
+              "help": {
+                "text": "- Description: GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0: Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0. Update to version 3.23.1.\n- Advisory:\n  - Vulnerability: GHSA-rgwj-5xj2-c3m3\n  - Component: pkg:npm/mysql2@1.7.0\n- Mitigation: Update to version 3.23.1.",
+                "markdown": "- Description: GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0: Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0. Update to version 3.23.1.\n- Advisory:\n  - Vulnerability: `GHSA-rgwj-5xj2-c3m3`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.23.1."
+              },
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "GHSA-rgwj-5xj2-c3m3",
+                  "security"
+                ]
+              }
+            },
+            {
               "id": "a4e17d51-43bf-3f5e-8dc7-8cd4e9209183",
               "name": "Open Redirect Vulnerability",
               "helpUri": "https://www.glog.ai/",
@@ -3387,6 +4332,1851 @@
           "properties": {
             "glog-source-rule-id": "resources.rules.glog-javascript.javascript.sequelize.logging-not-disabled",
             "glog-source-cwe": "CWE-532"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-21507/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2024-21507 in pkg:npm/mysql2@1.7.0: mysql2 cache poisoning vulnerability. Update to version 3.9.3 to resolve CVE-2024-21507 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: mysql2 cache poisoning vulnerability\n- Advisory:\n  - Vulnerability: `CVE-2024-21507`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.3 to resolve CVE-2024-21507 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-21507 in CVE-2024-21507/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-21507 in CVE-2024-21507/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "05adeaaf2e0a8297195b5c11501299cbf7631afa8a12be490a594f9db180a384:1",
+            "glog-pfp-ruleFileLineCode/v1": "dc62a03a0fd29336b468a574525357b6e0e45bd670c80b76e1c13898de041b61",
+            "glog-pfp-ruleFileCode/v1": "7c2942fd9989e06f49258854e7cfa0b8c8a7050aebeb4f43ae10dc59e979a433",
+            "primaryLocationLineHash": "05adeaaf2e0a8297195b5c11501299cbf7631afa8a12be490a594f9db180a384:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "7c2942fd9989e06f49258854e7cfa0b8c8a7050aebeb4f43ae10dc59e979a433"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-21507/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-21508/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2024-21508 in pkg:npm/mysql2@1.7.0: mysql2 Remote Code Execution (RCE) via the readCodeFor function. Update to version 3.9.4 to resolve CVE-2024-21508 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: mysql2 Remote Code Execution (RCE) via the readCodeFor function\n- Advisory:\n  - Vulnerability: `CVE-2024-21508`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21508 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-21508 in CVE-2024-21508/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-21508 in CVE-2024-21508/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "e8077828a7623c6da7e7da2dc65279500748edf457dbdbf2c8bc59f37fd631fb:1",
+            "glog-pfp-ruleFileLineCode/v1": "254202386ee8006be2d2752e21619a97d725454e11cca4266510d7a3dc1699e2",
+            "glog-pfp-ruleFileCode/v1": "7310bd94f592fd6af7f945b04131a95a901ebbd11994d58675bb8c211e0ebe05",
+            "primaryLocationLineHash": "e8077828a7623c6da7e7da2dc65279500748edf457dbdbf2c8bc59f37fd631fb:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "7310bd94f592fd6af7f945b04131a95a901ebbd11994d58675bb8c211e0ebe05"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-21508/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-21509/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2024-21509 in pkg:npm/mysql2@1.7.0: mysql2 vulnerable to Prototype Poisoning. Update to version 3.9.4 to resolve CVE-2024-21509 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: mysql2 vulnerable to Prototype Poisoning\n- Advisory:\n  - Vulnerability: `CVE-2024-21509`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.4 to resolve CVE-2024-21509 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-21509 in CVE-2024-21509/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-21509 in CVE-2024-21509/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "da7c7877e49904855f9041adabfe2bcc288df6d2950e0ce1c1b0ed34842605eb:1",
+            "glog-pfp-ruleFileLineCode/v1": "c7275849bb530b6c667d25eb7f8cd012988d60ad37669d4972efc1a516f9424b",
+            "glog-pfp-ruleFileCode/v1": "8b35dc22a7f12f33c89b72d7ff093b0cd04f0d62502a8d3b8d0473c3caab2e94",
+            "primaryLocationLineHash": "da7c7877e49904855f9041adabfe2bcc288df6d2950e0ce1c1b0ed34842605eb:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "8b35dc22a7f12f33c89b72d7ff093b0cd04f0d62502a8d3b8d0473c3caab2e94"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-21509/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-21511/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2024-21511 in pkg:npm/mysql2@1.7.0: MySQL2 for Node Arbitrary Code Injection. Update to version 3.9.7 to resolve CVE-2024-21511 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: MySQL2 for Node Arbitrary Code Injection\n- Advisory:\n  - Vulnerability: `CVE-2024-21511`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.7 to resolve CVE-2024-21511 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-21511 in CVE-2024-21511/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-21511 in CVE-2024-21511/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "6ca2a74229abda45f58eff2ae3d3673c5a3867ca0a9ff62c37670d3861c95f05:1",
+            "glog-pfp-ruleFileLineCode/v1": "46aa1e0c53e344da0d5a62a9359a056e879f156651207ae57fcf284657a37a44",
+            "glog-pfp-ruleFileCode/v1": "1c882d08280214b3bc22609e9bab9611e5a956c408a883a1a0c9aab7c59cf72d",
+            "primaryLocationLineHash": "6ca2a74229abda45f58eff2ae3d3673c5a3867ca0a9ff62c37670d3861c95f05:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "1c882d08280214b3bc22609e9bab9611e5a956c408a883a1a0c9aab7c59cf72d"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-21511/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-21512/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2024-21512 in pkg:npm/mysql2@1.7.0: mysql2 vulnerable to Prototype Pollution. Update to version 3.9.8 to resolve CVE-2024-21512 or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: mysql2 vulnerable to Prototype Pollution\n- Advisory:\n  - Vulnerability: `CVE-2024-21512`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.9.8 to resolve CVE-2024-21512 or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-21512 in CVE-2024-21512/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-21512 in CVE-2024-21512/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "7e0345d0cb5219f9e0c5282bd8cd3f3123cbeb1499714b1ad076dc2f57531076:1",
+            "glog-pfp-ruleFileLineCode/v1": "4e32fda205fa226b98e707308e0879d016eff79ab9cf24dc91322db5e843f53a",
+            "glog-pfp-ruleFileCode/v1": "bb31d5d60a1e4a29ffc7b872c4c55407ecf6e59e6e803b166e01ca24781aeac3",
+            "primaryLocationLineHash": "7e0345d0cb5219f9e0c5282bd8cd3f3123cbeb1499714b1ad076dc2f57531076:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "bb31d5d60a1e4a29ffc7b872c4c55407ecf6e59e6e803b166e01ca24781aeac3"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-21512/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-28863/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2024-28863 in pkg:npm/tar@2.2.2: Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2. Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2024-28863`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 6.2.1 to resolve CVE-2024-28863 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-28863 in CVE-2024-28863/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "2659973b5e17f45842e9d5c78ca313ee59e455da83e89321b303ecee39d408e3:1",
+            "glog-pfp-ruleFileLineCode/v1": "133ecefd7ac57d496af58bac7f7b67e4d7e6cbc8eed1681ba3ee45edfbee24c3",
+            "glog-pfp-ruleFileCode/v1": "24bd504b71a66141105be7bce489e5f55ef8b9ec575bf3b329de2b05c092926b",
+            "primaryLocationLineHash": "2659973b5e17f45842e9d5c78ca313ee59e455da83e89321b303ecee39d408e3:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "24bd504b71a66141105be7bce489e5f55ef8b9ec575bf3b329de2b05c092926b"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-28863/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-33883/pkg:npm/ejs@2.7.4",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2024-33883 in pkg:npm/ejs@2.7.4: ejs lacks certain pollution protection. Update to version 3.1.10.",
+            "markdown": "- Description: ejs lacks certain pollution protection\n- Advisory:\n  - Vulnerability: `CVE-2024-33883`\n  - Component: `pkg:npm/ejs@2.7.4`\n- Mitigation: Update to version 3.1.10."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-33883 in CVE-2024-33883/pkg:npm/ejs@2.7.4"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-33883 in CVE-2024-33883/pkg:npm/ejs@2.7.4"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "1ca175dcc9e78438703df22b0824dcaa28d55e41ad204caeadbe47fc649a67b6:1",
+            "glog-pfp-ruleFileLineCode/v1": "8e210c2b13a8a28189d6b1650ede1d8dcb76ddc8db406a2159951acf3e811aef",
+            "glog-pfp-ruleFileCode/v1": "4b2ba815345ea15bcf7d8421f6643b07063c824e803ed6a9f89819bd58a5ff6d",
+            "primaryLocationLineHash": "1ca175dcc9e78438703df22b0824dcaa28d55e41ad204caeadbe47fc649a67b6:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "4b2ba815345ea15bcf7d8421f6643b07063c824e803ed6a9f89819bd58a5ff6d"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-33883/pkg:npm/ejs@2.7.4"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-34391/pkg:npm/libxmljs@0.19.10",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2024-34391 in pkg:npm/libxmljs@0.19.10: libxmljs vulnerable to type confusion when parsing specially crafted XML.",
+            "markdown": "- Description: libxmljs vulnerable to type confusion when parsing specially crafted XML\n- Advisory:\n  - Vulnerability: `CVE-2024-34391`\n  - Component: `pkg:npm/libxmljs@0.19.10`"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-34391 in CVE-2024-34391/pkg:npm/libxmljs@0.19.10"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-34391 in CVE-2024-34391/pkg:npm/libxmljs@0.19.10"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "9bb9b95fc19956cc0f90004d23dfa098fcd49fd074d8db9657260fe9405312f9:1",
+            "glog-pfp-ruleFileLineCode/v1": "a4490bb3d6d408db7333fca8257a477ef10e6a638bc963c596b37c7e221d9658",
+            "glog-pfp-ruleFileCode/v1": "b7590e0d4a636b1068691e980d730ea263844daa4980acfb9ec311433ffebc65",
+            "primaryLocationLineHash": "9bb9b95fc19956cc0f90004d23dfa098fcd49fd074d8db9657260fe9405312f9:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "b7590e0d4a636b1068691e980d730ea263844daa4980acfb9ec311433ffebc65"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-34391/pkg:npm/libxmljs@0.19.10"
+          }
+        },
+        {
+          "ruleId": "CVE-2024-47764/pkg:npm/cookie@0.4.0",
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "CVE-2024-47764 in pkg:npm/cookie@0.4.0: cookie accepts cookie name, path, and domain with out of bounds characters. Update to version 0.7.0.",
+            "markdown": "- Description: cookie accepts cookie name, path, and domain with out of bounds characters\n- Advisory:\n  - Vulnerability: `CVE-2024-47764`\n  - Component: `pkg:npm/cookie@0.4.0`\n- Mitigation: Update to version 0.7.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2024-47764 in CVE-2024-47764/pkg:npm/cookie@0.4.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2024-47764 in CVE-2024-47764/pkg:npm/cookie@0.4.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "6f061f6a562e1c3869156c1a166a8d2758b1a461c8f5d1678ee27a2e9a71de7f:1",
+            "glog-pfp-ruleFileLineCode/v1": "f6d28ddc25e602a9d8a3aae41b7aae00388ae631444550298279d368d4206931",
+            "glog-pfp-ruleFileCode/v1": "8111bf9673f3a44830ea7a6baa7efac5c6a26b2acde9d7f14b3ab98ec6a29922",
+            "primaryLocationLineHash": "6f061f6a562e1c3869156c1a166a8d2758b1a461c8f5d1678ee27a2e9a71de7f:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "8111bf9673f3a44830ea7a6baa7efac5c6a26b2acde9d7f14b3ab98ec6a29922"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2024-47764/pkg:npm/cookie@0.4.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2025-12758/pkg:npm/validator@10.11.0",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2025-12758 in pkg:npm/validator@10.11.0: Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements. Update to version 13.15.22.",
+            "markdown": "- Description: Validator is Vulnerable to Incomplete Filtering of One or More Instances of Special Elements\n- Advisory:\n  - Vulnerability: `CVE-2025-12758`\n  - Component: `pkg:npm/validator@10.11.0`\n- Mitigation: Update to version 13.15.22."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2025-12758 in CVE-2025-12758/pkg:npm/validator@10.11.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2025-12758 in CVE-2025-12758/pkg:npm/validator@10.11.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "41ad8c5f50bd182bb52c84499be7b3b02f6e47b9a909924707a9c41e4cd5bfed:1",
+            "glog-pfp-ruleFileLineCode/v1": "ae5cef5ef6a882ed0df74f9526208c922ab5c5cf535b344bf4f575c9c7fec822",
+            "glog-pfp-ruleFileCode/v1": "b8fdccbfe3aed2ef452f389d7f3649bd40d7ba55857ef141f8696b1d3ba7add9",
+            "primaryLocationLineHash": "41ad8c5f50bd182bb52c84499be7b3b02f6e47b9a909924707a9c41e4cd5bfed:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "b8fdccbfe3aed2ef452f389d7f3649bd40d7ba55857ef141f8696b1d3ba7add9"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2025-12758/pkg:npm/validator@10.11.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2025-15284/pkg:npm/qs@6.5.6",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2025-15284 in pkg:npm/qs@6.5.6: qs&#39;s arrayLimit bypass in its bracket notation allows DoS via memory exhaustion. Update to version 6.14.1 to resolve CVE-2025-15284 or update to version 6.16.0 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: qs&#39;s arrayLimit bypass in its bracket notation allows DoS via memory exhaustion\n- Advisory:\n  - Vulnerability: `CVE-2025-15284`\n  - Component: `pkg:npm/qs@6.5.6`\n- Mitigation: Update to version 6.14.1 to resolve CVE-2025-15284 or update to version 6.16.0 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2025-15284 in CVE-2025-15284/pkg:npm/qs@6.5.6"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2025-15284 in CVE-2025-15284/pkg:npm/qs@6.5.6"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "a9bd4c18fa15770a2dcaf6de4df6f1ae6f176149b9971c2afbb76ef60f2a87f9:1",
+            "glog-pfp-ruleFileLineCode/v1": "9a0421e24143793dc4ca5b75889838ab15e081d2da18608a5e5292ab04e2ebe0",
+            "glog-pfp-ruleFileCode/v1": "c825de00ac7bb307de986d016817052e127177ff3a713bb84855e505af5c8cd9",
+            "primaryLocationLineHash": "a9bd4c18fa15770a2dcaf6de4df6f1ae6f176149b9971c2afbb76ef60f2a87f9:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "c825de00ac7bb307de986d016817052e127177ff3a713bb84855e505af5c8cd9"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2025-15284/pkg:npm/qs@6.5.6"
+          }
+        },
+        {
+          "ruleId": "CVE-2025-56200/pkg:npm/validator@10.11.0",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2025-56200 in pkg:npm/validator@10.11.0: validator.js has a URL validation bypass vulnerability in its isURL function. Update to version 13.15.20 to resolve CVE-2025-56200 or update to version 13.15.22 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: validator.js has a URL validation bypass vulnerability in its isURL function\n- Advisory:\n  - Vulnerability: `CVE-2025-56200`\n  - Component: `pkg:npm/validator@10.11.0`\n- Mitigation: Update to version 13.15.20 to resolve CVE-2025-56200 or update to version 13.15.22 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2025-56200 in CVE-2025-56200/pkg:npm/validator@10.11.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2025-56200 in CVE-2025-56200/pkg:npm/validator@10.11.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "7dea729bbf0efacf07c9663152816a6a2d5733fb60132ef14919af5dd0990d30:1",
+            "glog-pfp-ruleFileLineCode/v1": "b2f724f6196a9177880d5da1a73385de68c3ac65082b26a8d57b7da63ec967a0",
+            "glog-pfp-ruleFileCode/v1": "e2b66bf1a8a45de67710e1f8aadc812940b43b8f3f9e5ec5839b5eecca87efab",
+            "primaryLocationLineHash": "7dea729bbf0efacf07c9663152816a6a2d5733fb60132ef14919af5dd0990d30:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "e2b66bf1a8a45de67710e1f8aadc812940b43b8f3f9e5ec5839b5eecca87efab"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2025-56200/pkg:npm/validator@10.11.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2025-7783/pkg:npm/form-data@2.3.3",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2025-7783 in pkg:npm/form-data@2.3.3: form-data uses unsafe random function in form-data for choosing boundary. Update to version 2.5.4 to resolve CVE-2025-7783 or update to version 2.5.6 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: form-data uses unsafe random function in form-data for choosing boundary\n- Advisory:\n  - Vulnerability: `CVE-2025-7783`\n  - Component: `pkg:npm/form-data@2.3.3`\n- Mitigation: Update to version 2.5.4 to resolve CVE-2025-7783 or update to version 2.5.6 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2025-7783 in CVE-2025-7783/pkg:npm/form-data@2.3.3"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2025-7783 in CVE-2025-7783/pkg:npm/form-data@2.3.3"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "e79ed7132c3c2eb1a8f45622ad37555f12ab61dfb07f8880fe3bd499db5061bd:1",
+            "glog-pfp-ruleFileLineCode/v1": "e1921b35d033b411af86ba7d3e1db471f5e31e84f75669323229474beb8e4f57",
+            "glog-pfp-ruleFileCode/v1": "116b7ae872d1a09dd57d5c1f4dffd4384644f59061108260cec3d4545f4e8547",
+            "primaryLocationLineHash": "e79ed7132c3c2eb1a8f45622ad37555f12ab61dfb07f8880fe3bd499db5061bd:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "116b7ae872d1a09dd57d5c1f4dffd4384644f59061108260cec3d4545f4e8547"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2025-7783/pkg:npm/form-data@2.3.3"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-12143/pkg:npm/form-data@2.3.3",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-12143 in pkg:npm/form-data@2.3.3: form-data: CRLF injection in form-data via unescaped multipart field names and filenames. Update to version 2.5.6.",
+            "markdown": "- Description: form-data: CRLF injection in form-data via unescaped multipart field names and filenames\n- Advisory:\n  - Vulnerability: `CVE-2026-12143`\n  - Component: `pkg:npm/form-data@2.3.3`\n- Mitigation: Update to version 2.5.6."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-12143 in CVE-2026-12143/pkg:npm/form-data@2.3.3"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-12143 in CVE-2026-12143/pkg:npm/form-data@2.3.3"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "204874cfba8352145fdba8a86fb19c5eb29139cfbbb9be57f85e693f7945f5be:1",
+            "glog-pfp-ruleFileLineCode/v1": "6dd9a7c7483d2f018219f83a6a568c3de1bba36fb3d7b230dfe06b0115952712",
+            "glog-pfp-ruleFileCode/v1": "1936f0f24210193f2edb9e3eab3f49d76655db1e75caa04556a3078dd9cea356",
+            "primaryLocationLineHash": "204874cfba8352145fdba8a86fb19c5eb29139cfbbb9be57f85e693f7945f5be:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "1936f0f24210193f2edb9e3eab3f49d76655db1e75caa04556a3078dd9cea356"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-12143/pkg:npm/form-data@2.3.3"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140118/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140118 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140118`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140118 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140118 in CVE-2026-140118/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "3ceabd14fc36704d7776c8ca9b95e750d9661cb6f74262809c1958eb555d9400:1",
+            "glog-pfp-ruleFileLineCode/v1": "05df2f31b2dd81d59545eb055a58ec4127ddadaea8b26d5cf6f1f2b2771e5748",
+            "glog-pfp-ruleFileCode/v1": "84ff57b128682d2e8589ad478004cf14755e1dcef36c31c4095847bac1919405",
+            "primaryLocationLineHash": "3ceabd14fc36704d7776c8ca9b95e750d9661cb6f74262809c1958eb555d9400:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "84ff57b128682d2e8589ad478004cf14755e1dcef36c31c4095847bac1919405"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140118/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140119/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140119 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140119`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140119 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140119 in CVE-2026-140119/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "5d1df85cf3c45307bed164f328e9f6faaaf40d6aa94e9be7928a5e81874755c2:1",
+            "glog-pfp-ruleFileLineCode/v1": "6d4e49ceaa9a6430ebac21c67729560a12c239298c0d5f2a6b50c212c6b33d11",
+            "glog-pfp-ruleFileCode/v1": "cc16276de935078e6bfd4375f69707f9d88acd6d454260c9aca3864a3f167f89",
+            "primaryLocationLineHash": "5d1df85cf3c45307bed164f328e9f6faaaf40d6aa94e9be7928a5e81874755c2:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "cc16276de935078e6bfd4375f69707f9d88acd6d454260c9aca3864a3f167f89"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140119/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140229/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140229 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140229`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140229 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140229 in CVE-2026-140229/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "bfac86305f1c233abbe20522dd97b9f640706de1f110f6509b466cdd1f2c242a:1",
+            "glog-pfp-ruleFileLineCode/v1": "b6d4caf05d8bc5c4fa11456fbfabf39904bee6d1dc91537512ee0f2640a7ecfe",
+            "glog-pfp-ruleFileCode/v1": "fa8312225c9db26b63e0717dcaef8980d33c91a0efa02eafb6b854acbc38eea8",
+            "primaryLocationLineHash": "bfac86305f1c233abbe20522dd97b9f640706de1f110f6509b466cdd1f2c242a:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "fa8312225c9db26b63e0717dcaef8980d33c91a0efa02eafb6b854acbc38eea8"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140229/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140230/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140230 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140230`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140230 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140230 in CVE-2026-140230/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "2ca96e5b8c688566bb200b93e1b8ddc6768cb12f9881e9c8aa374a63cc6eef95:1",
+            "glog-pfp-ruleFileLineCode/v1": "af7fa8ed856a7c4f641572ba735c7073e370ed6d07e6f24150c0865cfa4fe80a",
+            "glog-pfp-ruleFileCode/v1": "0b8a35ce26b8ac55e0f90fb7c7986a97cdf069cb79196da6f5b002cfc3509a5b",
+            "primaryLocationLineHash": "2ca96e5b8c688566bb200b93e1b8ddc6768cb12f9881e9c8aa374a63cc6eef95:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "0b8a35ce26b8ac55e0f90fb7c7986a97cdf069cb79196da6f5b002cfc3509a5b"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140230/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140231/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140231 in pkg:npm/tar@2.2.2: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound. Update to version 8.0.0 to resolve CVE-2026-140231 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound\n- Advisory:\n  - Vulnerability: `CVE-2026-140231`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140231 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140231 in CVE-2026-140231/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140231 in CVE-2026-140231/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "ea7a65ed2d58d98bb5fdb5ef6c1d140e39cf5290aee18f883ef3af0af1b22beb:1",
+            "glog-pfp-ruleFileLineCode/v1": "e534652982b51974f8b5adf7cacdd373c9d5cdcc06d55b106852476c30940cd7",
+            "glog-pfp-ruleFileCode/v1": "02d801b38804cfec5bbadb9e663254fc2a7e61b5c6d2a412428fd9d4d9e245a2",
+            "primaryLocationLineHash": "ea7a65ed2d58d98bb5fdb5ef6c1d140e39cf5290aee18f883ef3af0af1b22beb:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "02d801b38804cfec5bbadb9e663254fc2a7e61b5c6d2a412428fd9d4d9e245a2"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140231/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140234/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140234 in pkg:npm/tar@2.2.2: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes. Update to version 8.0.0 to resolve CVE-2026-140234 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes\n- Advisory:\n  - Vulnerability: `CVE-2026-140234`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140234 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140234 in CVE-2026-140234/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140234 in CVE-2026-140234/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "608cc5ab1f28f9b5b24dee872983ea9074c5a6ab467cb5e4732ef1e27d212515:1",
+            "glog-pfp-ruleFileLineCode/v1": "14b80680ac8a5de4e56fe462bb1a75c0270a591461a96e616ffda422a9da1f1c",
+            "glog-pfp-ruleFileCode/v1": "ee20361e9be0bfccef3d50fc23879724b3569a716d46f3403101e4957885eaeb",
+            "primaryLocationLineHash": "608cc5ab1f28f9b5b24dee872983ea9074c5a6ab467cb5e4732ef1e27d212515:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "ee20361e9be0bfccef3d50fc23879724b3569a716d46f3403101e4957885eaeb"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140234/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140236/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140236 in pkg:npm/tar@2.2.2: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies. Update to version 8.0.0 to resolve CVE-2026-140236 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies\n- Advisory:\n  - Vulnerability: `CVE-2026-140236`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140236 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140236 in CVE-2026-140236/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140236 in CVE-2026-140236/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "97851155d56351111a7193e8af7c414160a8b5ad1da3c0d90e371885f0159df7:1",
+            "glog-pfp-ruleFileLineCode/v1": "f475df6a8f7d7b89502f828d93479b8a6f18a8a64181c877bee5885ac1a14eb8",
+            "glog-pfp-ruleFileCode/v1": "f9fa636e27b1ffe5cc76e33291edc4a1cadc533713789b1dc73c14756dfd5178",
+            "primaryLocationLineHash": "97851155d56351111a7193e8af7c414160a8b5ad1da3c0d90e371885f0159df7:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "f9fa636e27b1ffe5cc76e33291edc4a1cadc533713789b1dc73c14756dfd5178"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140236/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140238/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140238 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140238`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140238 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140238 in CVE-2026-140238/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "312cbfbf8268b43bcfd7db010fad353357267c1cd911c40bdc2d94b695f47086:1",
+            "glog-pfp-ruleFileLineCode/v1": "d64cfc205d80b392bcb3f481a2469a4024851d3dfa671224567cbd4a1446dcf6",
+            "glog-pfp-ruleFileCode/v1": "009b1a47d2cec7ceff31158915742bc9a3ac894a5458b8e6d977616fbe0bd61a",
+            "primaryLocationLineHash": "312cbfbf8268b43bcfd7db010fad353357267c1cd911c40bdc2d94b695f47086:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "009b1a47d2cec7ceff31158915742bc9a3ac894a5458b8e6d977616fbe0bd61a"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140238/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140239/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140239 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140239`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140239 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140239 in CVE-2026-140239/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "76c1d02d617cbfea36b223c2730536da2a024aa6a033d4e043db45005fab14a9:1",
+            "glog-pfp-ruleFileLineCode/v1": "74699665709bcb9174de16e755db6c7c25b4359b11a30faa9061c71717270e06",
+            "glog-pfp-ruleFileCode/v1": "fd4928b6c96ee66e3ec9bfc4f7ede7c7a8a98d4e29bd597c92f7d7a08fc74a95",
+            "primaryLocationLineHash": "76c1d02d617cbfea36b223c2730536da2a024aa6a033d4e043db45005fab14a9:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "fd4928b6c96ee66e3ec9bfc4f7ede7c7a8a98d4e29bd597c92f7d7a08fc74a95"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140239/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140240/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140240 in pkg:npm/tar@2.2.2: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping. Update to version 8.0.2.",
+            "markdown": "- Description: node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping\n- Advisory:\n  - Vulnerability: `CVE-2026-140240`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.2."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140240 in CVE-2026-140240/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140240 in CVE-2026-140240/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "3ab9fea557641d65522e7f58b3aad7c98d5548003e1336c3f1787ad532d57193:1",
+            "glog-pfp-ruleFileLineCode/v1": "7353ea8438efcc75c5f077363c64c07feac33984fed4729bd047876911ff9178",
+            "glog-pfp-ruleFileCode/v1": "69e381cf865bb8c59963776a404dc6a9f514817f18e413b8a12f99e0065adb92",
+            "primaryLocationLineHash": "3ab9fea557641d65522e7f58b3aad7c98d5548003e1336c3f1787ad532d57193:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "69e381cf865bb8c59963776a404dc6a9f514817f18e413b8a12f99e0065adb92"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140240/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140244/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140244 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140244`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140244 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140244 in CVE-2026-140244/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "6d3431cfcc78ab281da5df0c05fa6a210d6770a149e1b8a79fcd09b7cbc2086b:1",
+            "glog-pfp-ruleFileLineCode/v1": "d2796f596f691f88cd50cd4f119ef87fe5677570bb5b2f16b8787367aadb76f7",
+            "glog-pfp-ruleFileCode/v1": "87c68d4f559dda7f07fab4fb2a78dfb744d63c03538b1ce42819620b586dab80",
+            "primaryLocationLineHash": "6d3431cfcc78ab281da5df0c05fa6a210d6770a149e1b8a79fcd09b7cbc2086b:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "87c68d4f559dda7f07fab4fb2a78dfb744d63c03538b1ce42819620b586dab80"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140244/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140246/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140246 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140246`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140246 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140246 in CVE-2026-140246/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "3bdbcc5c2e5243c63d7a0a62367c352efe228775a193caf4c0543d105c08edea:1",
+            "glog-pfp-ruleFileLineCode/v1": "54e3303c9b07c1c8e5e93216dcf0a7d66c7cdfe1fd2f0fb412d086cb43ff0ff4",
+            "glog-pfp-ruleFileCode/v1": "21c1994b40c4564b317de7f73124159841088ffde720764ab7c7ea59835dbbad",
+            "primaryLocationLineHash": "3bdbcc5c2e5243c63d7a0a62367c352efe228775a193caf4c0543d105c08edea:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "21c1994b40c4564b317de7f73124159841088ffde720764ab7c7ea59835dbbad"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140246/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-140247/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-140247 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2. Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-140247`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 8.0.0 to resolve CVE-2026-140247 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-140247 in CVE-2026-140247/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "46b89ac4e5fe6f585d6852aa207f80411adaec23f737e81dbff08486feacf690:1",
+            "glog-pfp-ruleFileLineCode/v1": "742ea97484ddc7228a427ed8bccbe7a3c25d927bfe4ec76cd3c2bfb35c8644e6",
+            "glog-pfp-ruleFileCode/v1": "d8ac23c4c3fc48aec78bdf48f877dd14f4c1ca38f8f4d5a9a9a7b96dd75520c0",
+            "primaryLocationLineHash": "46b89ac4e5fe6f585d6852aa207f80411adaec23f737e81dbff08486feacf690:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "d8ac23c4c3fc48aec78bdf48f877dd14f4c1ca38f8f4d5a9a9a7b96dd75520c0"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-140247/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-144291/pkg:npm/glob@7.2.3",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-144291 in pkg:npm/glob@7.2.3: Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3. Update to version 14.0.6.",
+            "markdown": "- Description: Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3\n- Advisory:\n  - Vulnerability: `CVE-2026-144291`\n  - Component: `pkg:npm/glob@7.2.3`\n- Mitigation: Update to version 14.0.6."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-144291 in CVE-2026-144291/pkg:npm/glob@7.2.3"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "18920cb88e55a63824c5da01cf0322e75163c52612f446ba1b0cd4c4cf464fad:1",
+            "glog-pfp-ruleFileLineCode/v1": "6fdc8c56181797c951b58354f31388812033f233ab8cb24ddd5283d148cf8e47",
+            "glog-pfp-ruleFileCode/v1": "e05fd1808821cdecd8057191ab7a0a0e09c534093c6bef98b95d11107679368f",
+            "primaryLocationLineHash": "18920cb88e55a63824c5da01cf0322e75163c52612f446ba1b0cd4c4cf464fad:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "e05fd1808821cdecd8057191ab7a0a0e09c534093c6bef98b95d11107679368f"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-144291/pkg:npm/glob@7.2.3"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-23745/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-23745 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2. Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-23745`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.3 to resolve CVE-2026-23745 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-23745 in CVE-2026-23745/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "92c845190cdbc372dcffee7341c56181bdb905e7ade38ef636295f9079ec8d96:1",
+            "glog-pfp-ruleFileLineCode/v1": "a21de0bf26845196a7d603d93d38cd13b9d644e917c0751210dd13933fadbb29",
+            "glog-pfp-ruleFileCode/v1": "3e6c6d6e776f8edc657c1cd35c0cdf7aa45a46925dcf3d988394411d4b637a8d",
+            "primaryLocationLineHash": "92c845190cdbc372dcffee7341c56181bdb905e7ade38ef636295f9079ec8d96:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "3e6c6d6e776f8edc657c1cd35c0cdf7aa45a46925dcf3d988394411d4b637a8d"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-23745/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-23950/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-23950 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2. Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-23950`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.4 to resolve CVE-2026-23950 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-23950 in CVE-2026-23950/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "c52f5378405c8aa58a9cd8418d414b01562214f8eb8f9821596e4e452276b917:1",
+            "glog-pfp-ruleFileLineCode/v1": "679bc8bcf5f5ef145757b81308da1035d0b62a159855eb87e878c2b406563cbe",
+            "glog-pfp-ruleFileCode/v1": "78861c4492b065aaddf5760ace2dd7b024c91baa5026ab13be355214f8e051d8",
+            "primaryLocationLineHash": "c52f5378405c8aa58a9cd8418d414b01562214f8eb8f9821596e4e452276b917:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "78861c4492b065aaddf5760ace2dd7b024c91baa5026ab13be355214f8e051d8"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-23950/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-24842/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-24842 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2. Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-24842`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.7 to resolve CVE-2026-24842 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-24842 in CVE-2026-24842/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "0571e2b099c03ccc8d1a7f214af0acd8ffdf099d02edfb1b75f81c0018fc7b27:1",
+            "glog-pfp-ruleFileLineCode/v1": "4466f23b14d151e1a05f8afe3dac82786a0657620fa66c0bc8eecef854373268",
+            "glog-pfp-ruleFileCode/v1": "be61aa8a92f29de6de57f7c135e0c00052789a08397680f3182a85a5c62d4fec",
+            "primaryLocationLineHash": "0571e2b099c03ccc8d1a7f214af0acd8ffdf099d02edfb1b75f81c0018fc7b27:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "be61aa8a92f29de6de57f7c135e0c00052789a08397680f3182a85a5c62d4fec"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-24842/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-26960/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-26960 in pkg:npm/tar@2.2.2: Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction. Update to version 7.5.8 to resolve CVE-2026-26960 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction\n- Advisory:\n  - Vulnerability: `CVE-2026-26960`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.8 to resolve CVE-2026-26960 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-26960 in CVE-2026-26960/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-26960 in CVE-2026-26960/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "6b13867fab5436b12139654613d39d321353cf7215ba40c14a3c8a634f019d53:1",
+            "glog-pfp-ruleFileLineCode/v1": "3b69b233499e9499a6460133393d83f3453a81c9a675e1edd309a6918277ee7a",
+            "glog-pfp-ruleFileCode/v1": "1b7531eff8fa1cedd0b1facbb04bbb6a67e00db005add482f143adce6a4dafeb",
+            "primaryLocationLineHash": "6b13867fab5436b12139654613d39d321353cf7215ba40c14a3c8a634f019d53:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "1b7531eff8fa1cedd0b1facbb04bbb6a67e00db005add482f143adce6a4dafeb"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-26960/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-29786/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-29786 in pkg:npm/tar@2.2.2: tar has Hardlink Path Traversal via Drive-Relative Linkpath. Update to version 7.5.10 to resolve CVE-2026-29786 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: tar has Hardlink Path Traversal via Drive-Relative Linkpath\n- Advisory:\n  - Vulnerability: `CVE-2026-29786`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.10 to resolve CVE-2026-29786 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-29786 in CVE-2026-29786/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-29786 in CVE-2026-29786/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "faf0e071d02c765753a272bd8ba60bf8ccffd524c942405cd4da4d7a25037b53:1",
+            "glog-pfp-ruleFileLineCode/v1": "cdc8f21d4beb721a57f30931ea991d8a47c6e903c8287d5df910f2c90790f42c",
+            "glog-pfp-ruleFileCode/v1": "f21e42a9357fe3775bd6fbfd9982617edc6ab31edad361a1cea8c02863b030c7",
+            "primaryLocationLineHash": "faf0e071d02c765753a272bd8ba60bf8ccffd524c942405cd4da4d7a25037b53:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "f21e42a9357fe3775bd6fbfd9982617edc6ab31edad361a1cea8c02863b030c7"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-29786/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-41907/pkg:npm/uuid@3.4.0",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-41907 in pkg:npm/uuid@3.4.0: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided. Update to version 11.1.1.",
+            "markdown": "- Description: uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided\n- Advisory:\n  - Vulnerability: `CVE-2026-41907`\n  - Component: `pkg:npm/uuid@3.4.0`\n- Mitigation: Update to version 11.1.1."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-41907 in CVE-2026-41907/pkg:npm/uuid@3.4.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-41907 in CVE-2026-41907/pkg:npm/uuid@3.4.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "02b48e0bd6a330adefb6e867d5292b24c07b742f3d29f3b50f8000b26eb8f33a:1",
+            "glog-pfp-ruleFileLineCode/v1": "e434eec602a9fcc12a6c0bcf9dd4cf66b2241616cf649e4440c8193ecb971499",
+            "glog-pfp-ruleFileCode/v1": "d2a92fe203c0fdf177ba5a28b8a044a870b9540518f5d326007fbbba8f775c74",
+            "primaryLocationLineHash": "02b48e0bd6a330adefb6e867d5292b24c07b742f3d29f3b50f8000b26eb8f33a:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "d2a92fe203c0fdf177ba5a28b8a044a870b9540518f5d326007fbbba8f775c74"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-41907/pkg:npm/uuid@3.4.0"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-53655/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-53655 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2. Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-53655`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.16 to resolve CVE-2026-53655 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-53655 in CVE-2026-53655/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "d7941d99c6c178622a8610e20729599fdd1b43accf2bd8f1c3764d23d037a9b1:1",
+            "glog-pfp-ruleFileLineCode/v1": "357c2c341e041c71c9a3cfd756daddc8da9a195f97e6131e9aebcc70d18392db",
+            "glog-pfp-ruleFileCode/v1": "4c04c4ffe0ff17953cf0528f69b708ad8c746c9742dfce6dec8e543856d2a60b",
+            "primaryLocationLineHash": "d7941d99c6c178622a8610e20729599fdd1b43accf2bd8f1c3764d23d037a9b1:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "4c04c4ffe0ff17953cf0528f69b708ad8c746c9742dfce6dec8e543856d2a60b"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-53655/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-59871/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-59871 in pkg:npm/tar@2.2.2: node-tar: Process crash via PAX numeric path type confusion. Update to version 7.5.18 to resolve CVE-2026-59871 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Process crash via PAX numeric path type confusion\n- Advisory:\n  - Vulnerability: `CVE-2026-59871`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59871 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-59871 in CVE-2026-59871/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-59871 in CVE-2026-59871/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "407d1bcee697206365522f23a6756a076f6c24ee9e6c7c5a6cc10d41840bde73:1",
+            "glog-pfp-ruleFileLineCode/v1": "26f57768e795e84d2988b296970bc2f12da4d362f0e65b2f24963084079d3b04",
+            "glog-pfp-ruleFileCode/v1": "fef3251d67444a8b65308303bb8b23ec375bcd13d3cb88ad404a9d706ef22a92",
+            "primaryLocationLineHash": "407d1bcee697206365522f23a6756a076f6c24ee9e6c7c5a6cc10d41840bde73:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "fef3251d67444a8b65308303bb8b23ec375bcd13d3cb88ad404a9d706ef22a92"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-59871/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-59873/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-59873 in pkg:npm/tar@2.2.2: node-tar: Decompression/parse DoS via unlimited input. Update to version 7.5.19 to resolve CVE-2026-59873 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Decompression/parse DoS via unlimited input\n- Advisory:\n  - Vulnerability: `CVE-2026-59873`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.19 to resolve CVE-2026-59873 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-59873 in CVE-2026-59873/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-59873 in CVE-2026-59873/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "3179cb5fde75603b71b71cb222f7218d50689520c9b4a962147ae3f4b52e9297:1",
+            "glog-pfp-ruleFileLineCode/v1": "dc2c6bc358344abf82ab605426ef5e38aa184f65f28ff3cd0db65412bc180d9c",
+            "glog-pfp-ruleFileCode/v1": "c2746f0b9e7f9db16e64fbcd4c1c1e8e730a8c70e21acbc2a34e9c61b8d4b218",
+            "primaryLocationLineHash": "3179cb5fde75603b71b71cb222f7218d50689520c9b4a962147ae3f4b52e9297:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "c2746f0b9e7f9db16e64fbcd4c1c1e8e730a8c70e21acbc2a34e9c61b8d4b218"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-59873/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-59874/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-59874 in pkg:npm/tar@2.2.2: node-tar: Negative tar entry size causes infinite loop in archive replace. Update to version 7.5.18 to resolve CVE-2026-59874 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: node-tar: Negative tar entry size causes infinite loop in archive replace\n- Advisory:\n  - Vulnerability: `CVE-2026-59874`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.18 to resolve CVE-2026-59874 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-59874 in CVE-2026-59874/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-59874 in CVE-2026-59874/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "7c56d2e04c6f0698ed5491a83eae2fc5a3fd678136f099fe4452bcbedd90a5cf:1",
+            "glog-pfp-ruleFileLineCode/v1": "c85f61f20a17dc99af545d2633414990721cdfe410c374f115e38dcb67f46829",
+            "glog-pfp-ruleFileCode/v1": "f3695e3219e967206923b4a9db9557b8212b9814cf7dc9ccd7e45eb303b6ca54",
+            "primaryLocationLineHash": "7c56d2e04c6f0698ed5491a83eae2fc5a3fd678136f099fe4452bcbedd90a5cf:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "f3695e3219e967206923b4a9db9557b8212b9814cf7dc9ccd7e45eb303b6ca54"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-59874/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-59875/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-59875 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2. Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-59875`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.17 to resolve CVE-2026-59875 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-59875 in CVE-2026-59875/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "0d6caa1402e5e497b4b96ae29e36d38d9efd1b111a9e061fffe90f1a54dafcd5:1",
+            "glog-pfp-ruleFileLineCode/v1": "574f0a29f7538098a2c5f643ec9914ddba383eba8d8c21e430c7e1af4e4fb090",
+            "glog-pfp-ruleFileCode/v1": "b310217f354150192576921a403e592513846b1aa01aa074f480abb2e44a3e26",
+            "primaryLocationLineHash": "0d6caa1402e5e497b4b96ae29e36d38d9efd1b111a9e061fffe90f1a54dafcd5:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "b310217f354150192576921a403e592513846b1aa01aa074f480abb2e44a3e26"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-59875/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-69240/pkg:npm/sequelize@4.44.4",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-69240 in pkg:npm/sequelize@4.44.4: Sequelize: SQL Injection (Oracle DB). Update to version 6.37.4.",
+            "markdown": "- Description: Sequelize: SQL Injection (Oracle DB)\n- Advisory:\n  - Vulnerability: `CVE-2026-69240`\n  - Component: `pkg:npm/sequelize@4.44.4`\n- Mitigation: Update to version 6.37.4."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-69240 in CVE-2026-69240/pkg:npm/sequelize@4.44.4"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-69240 in CVE-2026-69240/pkg:npm/sequelize@4.44.4"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "107597bf3ea75c4364721f6c5e4eef167b514dee1b7ee400f736f356bfc25eaa:1",
+            "glog-pfp-ruleFileLineCode/v1": "7c5c790c841934d8ccfd185f3acc1577b1d63792b60096bf6866691294263415",
+            "glog-pfp-ruleFileCode/v1": "3d973b994cfd0cce2354d5334ba25f1ffbbdf92e02407eacd82dd0915f9150a0",
+            "primaryLocationLineHash": "107597bf3ea75c4364721f6c5e4eef167b514dee1b7ee400f736f356bfc25eaa:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "3d973b994cfd0cce2354d5334ba25f1ffbbdf92e02407eacd82dd0915f9150a0"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-69240/pkg:npm/sequelize@4.44.4"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-73566/pkg:npm/tar@2.2.2",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "CVE-2026-73566 in pkg:npm/tar@2.2.2: Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2. Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2\n- Advisory:\n  - Vulnerability: `CVE-2026-73566`\n  - Component: `pkg:npm/tar@2.2.2`\n- Mitigation: Update to version 7.5.21 to resolve CVE-2026-73566 or update to version 8.0.2 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-73566 in CVE-2026-73566/pkg:npm/tar@2.2.2"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "a9dec01c4b23f103b8a9b2ad6d803120e6ac18358fa780ee56b6d5cb9a88a3fe:1",
+            "glog-pfp-ruleFileLineCode/v1": "29c2b59df0b75a68df0f8f91b25392ff7a79fd26226cb705ba12aaa627f54b0e",
+            "glog-pfp-ruleFileCode/v1": "3f212c65ba56ad0beb93ad8d767a2c0afc145477b4970dff39959f551046dd0f",
+            "primaryLocationLineHash": "a9dec01c4b23f103b8a9b2ad6d803120e6ac18358fa780ee56b6d5cb9a88a3fe:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "3f212c65ba56ad0beb93ad8d767a2c0afc145477b4970dff39959f551046dd0f"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-73566/pkg:npm/tar@2.2.2"
+          }
+        },
+        {
+          "ruleId": "CVE-2026-82417/pkg:npm/qs@6.5.6",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "CVE-2026-82417 in pkg:npm/qs@6.5.6: Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6. Update to version 6.16.0.",
+            "markdown": "- Description: Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6\n- Advisory:\n  - Vulnerability: `CVE-2026-82417`\n  - Component: `pkg:npm/qs@6.5.6`\n- Mitigation: Update to version 6.16.0."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability CVE-2026-82417 in CVE-2026-82417/pkg:npm/qs@6.5.6"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "47347bc8c152c7fee0d3f71e61155c2d74b03ba4513a34aaa55cd8b859c11601:1",
+            "glog-pfp-ruleFileLineCode/v1": "6c779f3835684c11462fd989f05cfe268fccc3fc9e34f7b497aed83eafc2a28b",
+            "glog-pfp-ruleFileCode/v1": "690b242ea72da2d7b5106daec9f9c982243c03271146eebb334798b69174b567",
+            "primaryLocationLineHash": "47347bc8c152c7fee0d3f71e61155c2d74b03ba4513a34aaa55cd8b859c11601:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "690b242ea72da2d7b5106daec9f9c982243c03271146eebb334798b69174b567"
+          },
+          "properties": {
+            "glog-source-rule-id": "CVE-2026-82417/pkg:npm/qs@6.5.6"
+          }
+        },
+        {
+          "ruleId": "GHSA-3f6p-5ww8-9rcr/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "GHSA-3f6p-5ww8-9rcr in pkg:npm/mysql2@1.7.0: MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials. Update to version 3.22.0 to resolve GHSA-3f6p-5ww8-9rcr or update to version 3.23.1 to resolve additional vulnerabilities for this package.",
+            "markdown": "- Description: MySQL2: Auth Plugin Downgrade to mysql_clear_password Leaks Plaintext Credentials\n- Advisory:\n  - Vulnerability: `GHSA-3f6p-5ww8-9rcr`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.22.0 to resolve GHSA-3f6p-5ww8-9rcr or update to version 3.23.1 to resolve additional vulnerabilities for this package."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability GHSA-3f6p-5ww8-9rcr in GHSA-3f6p-5ww8-9rcr/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability GHSA-3f6p-5ww8-9rcr in GHSA-3f6p-5ww8-9rcr/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "f8eb3cbeca35d573c96d30db21338d61c48becfb989805520a2f737310c98cbd:1",
+            "glog-pfp-ruleFileLineCode/v1": "31fa4487631512be8072fcdeab83a0268b8f905807b1768107912fa5a5eb6a87",
+            "glog-pfp-ruleFileCode/v1": "f976b1ad2743f604b425776926d68a3c209d0f1c162175f71f5f4be0df35c1b3",
+            "primaryLocationLineHash": "f8eb3cbeca35d573c96d30db21338d61c48becfb989805520a2f737310c98cbd:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "f976b1ad2743f604b425776926d68a3c209d0f1c162175f71f5f4be0df35c1b3"
+          },
+          "properties": {
+            "glog-source-rule-id": "GHSA-3f6p-5ww8-9rcr/pkg:npm/mysql2@1.7.0"
+          }
+        },
+        {
+          "ruleId": "GHSA-q3w9-g74q-vp5f/pkg:npm/express-fileupload@0.4.0",
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "GHSA-q3w9-g74q-vp5f in pkg:npm/express-fileupload@0.4.0: Denial of Service in express-fileupload. Update to version 1.1.6-alpha.6.",
+            "markdown": "- Description: Denial of Service in express-fileupload\n- Advisory:\n  - Vulnerability: `GHSA-q3w9-g74q-vp5f`\n  - Component: `pkg:npm/express-fileupload@0.4.0`\n- Mitigation: Update to version 1.1.6-alpha.6."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability GHSA-q3w9-g74q-vp5f in GHSA-q3w9-g74q-vp5f/pkg:npm/express-fileupload@0.4.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability GHSA-q3w9-g74q-vp5f in GHSA-q3w9-g74q-vp5f/pkg:npm/express-fileupload@0.4.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "7b8a36003f0420e09c431ed21d7ad3bf1d641439c468dad78515016e6dcde8bb:1",
+            "glog-pfp-ruleFileLineCode/v1": "a0c159daa0b71f7ee1a542e9f9411f9500231f942f2c36065f380c31f05dcb15",
+            "glog-pfp-ruleFileCode/v1": "19c8421de29fdb6714e4ac401459dbf4836a5ae07dd782d63fd444a7a863fbc1",
+            "primaryLocationLineHash": "7b8a36003f0420e09c431ed21d7ad3bf1d641439c468dad78515016e6dcde8bb:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "19c8421de29fdb6714e4ac401459dbf4836a5ae07dd782d63fd444a7a863fbc1"
+          },
+          "properties": {
+            "glog-source-rule-id": "GHSA-q3w9-g74q-vp5f/pkg:npm/express-fileupload@0.4.0"
+          }
+        },
+        {
+          "ruleId": "GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0",
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "GHSA-rgwj-5xj2-c3m3 in pkg:npm/mysql2@1.7.0: Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0. Update to version 3.23.1.",
+            "markdown": "- Description: Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0\n- Advisory:\n  - Vulnerability: `GHSA-rgwj-5xj2-c3m3`\n  - Component: `pkg:npm/mysql2@1.7.0`\n- Mitigation: Update to version 3.23.1."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "package-lock.json",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 1,
+                  "snippet": {
+                    "text": "Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0"
+                  },
+                  "sourceLanguage": "oss"
+                }
+              },
+              "message": {
+                "text": "Vulnerability GHSA-rgwj-5xj2-c3m3 in GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0"
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "primaryLocationLineHash/v1": "b3594c15661c7d1102f46aee54951345df0e6d2719f978211c9f595cb2c36f08:1",
+            "glog-pfp-ruleFileLineCode/v1": "ddf86970fdd65c6388d408e44067e0e5f4a1dcd0c46e638166655868fea26ef1",
+            "glog-pfp-ruleFileCode/v1": "73b3a208c92d130182351d84a941069065156d8966c1df436fff8ae21233897f",
+            "primaryLocationLineHash": "b3594c15661c7d1102f46aee54951345df0e6d2719f978211c9f595cb2c36f08:1"
+          },
+          "fingerprints": {
+            "glog-fp-ruleFileCode/v1": "73b3a208c92d130182351d84a941069065156d8966c1df436fff8ae21233897f"
+          },
+          "properties": {
+            "glog-source-rule-id": "GHSA-rgwj-5xj2-c3m3/pkg:npm/mysql2@1.7.0"
           }
         },
         {
