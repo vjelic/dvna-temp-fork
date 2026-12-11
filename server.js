@@ -9,6 +9,14 @@ var config = require('./config/server')
 
 //Initialize Express
 var app = express()
+app.disable('x-powered-by')
+app.use(function securityHeaders(req, res, next) {
+  res.setHeader('X-Frame-Options', 'DENY')
+  res.setHeader('X-Content-Type-Options', 'nosniff')
+  res.setHeader('X-XSS-Protection', '1; mode=block')
+  res.setHeader('Referrer-Policy', 'no-referrer')
+  next()
+})
 require('./core/passport')(passport)
 app.use(express.static('public'))
 app.set('view engine','ejs')
@@ -21,10 +29,10 @@ app.use(fileUpload());
 
 // Intialize Session
 app.use(session({
-  secret: 'keyboard cat',
+  secret: process.env.SESSION_SECRET || (() => { throw new Error('Missing required environment variable: SESSION_SECRET') })(),
   resave: true,
   saveUninitialized: true,
-  cookie: { secure: false }
+  cookie: { secure: process.env.NODE_ENV === 'production', httpOnly: true }
 }))
 
 // Initialize Passport
