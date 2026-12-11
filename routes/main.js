@@ -12,6 +12,9 @@ module.exports = function (passport) {
 	})
 
 	router.get('/learn/vulnerability/:vuln', authHandler.isAuthenticated, function (req, res) {
+		if (!Object.prototype.hasOwnProperty.call(vulnDict, req.params.vuln)) {
+			return res.status(404).send('404')
+		}
 		res.render('vulnerabilities/layout', {
 			vuln: req.params.vuln,
 			vuln_title: vulnDict[req.params.vuln],
