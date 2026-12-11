@@ -1,14 +1,15 @@
 var db = require('../models')
 var bCrypt = require('bcrypt')
-const exec = require('child_process').exec;
+const execFile = require('child_process').execFile;
 var mathjs = require('mathjs')
 var libxmljs = require("libxmljs");
-var serialize = require("node-serialize")
+var serialize = JSON
 const Op = db.Sequelize.Op
 
 module.exports.userSearch = function (req, res) {
-	var query = "SELECT name,id FROM Users WHERE login='" + req.body.login + "'";
+	var query = "SELECT name,id FROM Users WHERE login=:login";
 	db.sequelize.query(query, {
+		replacements: { login: req.body.login },
 		model: db.User
 	}).then(user => {
 		if (user.length) {
@@ -36,27 +37,42 @@ module.exports.userSearch = function (req, res) {
 }
 
 module.exports.ping = function (req, res) {
-	exec('ping -c 2 ' + req.body.address, function (err, stdout, stderr) {
-		output = stdout + stderr
-		res.render('app/ping', {
-			output: output
+	if (/^(\d{1,3}\.){3}\d{1,3}$/.test(req.body.address)) {
+		execFile('ping', ['-c', '2', req.body.address], function (err, stdout, stderr) {
+			output = stdout + stderr
+			res.render('app/ping', {
+				output: output
+			})
 		})
-	})
+	} else {
+		req.flash('danger', 'Invalid IP address')
+		res.render('app/ping', {
+			output: null
+		})
+	}
 }
 
 module.exports.listProducts = function (req, res) {
-	db.Product.findAll().then(products => {
+	db.Product.findAll({
+		attributes: ['id', 'name', 'code', 'tags', 'description']
+	}).then(products => {
 		output = {
 			products: products
 		}
 		res.render('app/products', {
 			output: output
 		})
+	}).catch(err => {
+		req.flash('danger', 'Internal Error')
+		res.render('app/products', {
+			output: null
+		})
 	})
 }
 
 module.exports.productSearch = function (req, res) {
 	db.Product.findAll({
+		attributes: ['id', 'name', 'code', 'tags', 'description'],
 		where: {
 			name: {
 				[Op.like]: '%' + req.body.name + '%'
@@ -70,6 +86,11 @@ module.exports.productSearch = function (req, res) {
 		res.render('app/products', {
 			output: output
 		})
+	}).catch(err => {
+		req.flash('danger', 'Internal Error')
+		res.render('app/products', {
+			output: null
+		})
 	})
 }
 
@@ -81,17 +102,34 @@ module.exports.modifyProduct = function (req, res) {
 		res.render('app/modifyproduct', {
 			output: output
 		})
+	} else if (typeof req.query.id !== 'string' || !/^\d+$/.test(req.query.id)) {
+		req.flash('danger', 'Invalid ID')
+		output = {
+			product: {}
+		}
+		res.render('app/modifyproduct', {
+			output: output
+		})
 	} else {
 		db.Product.find({
 			where: {
 				'id': req.query.id
-			}
+			},
+			attributes: ['id', 'name', 'code', 'tags', 'description']
 		}).then(product => {
 			if (!product) {
 				product = {}
 			}
 			output = {
 				product: product
+			}
+			res.render('app/modifyproduct', {
+				output: output
+			})
+		}).catch(err => {
+			req.flash('danger', 'Internal Error')
+			output = {
+				product: {}
 			}
 			res.render('app/modifyproduct', {
 				output: output
@@ -107,7 +145,8 @@ module.exports.modifyProductSubmit = function (req, res) {
 	db.Product.find({
 		where: {
 			'id': req.body.id
-		}
+		},
+		attributes: ['id', 'name', 'code', 'tags', 'description']
 	}).then(product => {
 		if (!product) {
 			product = new db.Product()
@@ -130,6 +169,14 @@ module.exports.modifyProductSubmit = function (req, res) {
 				output: output
 			})
 		})
+	}).catch(err => {
+		req.flash('danger', 'Internal Error')
+		output = {
+			product: {}
+		}
+		res.render('app/modifyproduct', {
+			output: output
+		})
 	})
 }
 
@@ -142,10 +189,21 @@ module.exports.userEdit = function (req, res) {
 }
 
 module.exports.userEditSubmit = function (req, res) {
+	var userId = parseInt(req.body.id, 10)
+	if (isNaN(userId) || userId !== req.user.id) {
+		req.flash('danger', 'Invalid ID')
+		res.render('app/useredit', {
+			userId: req.user.id,
+			userEmail: req.user.email,
+			userName: req.user.name,
+		})
+		return
+	}
 	db.User.find({
 		where: {
-			'id': req.body.id
-		}		
+			'id': userId
+		},
+		attributes: ['id', 'name', 'login', 'email']
 	}).then(user =>{
 		if(req.body.password.length>0){
 			if(req.body.password.length>0){
@@ -179,12 +237,26 @@ module.exports.userEditSubmit = function (req, res) {
 				userEmail: req.body.email,
 				userName: req.body.name,
 			})
+		}).catch(err => {
+			req.flash('danger', 'Internal Error')
+			res.render('app/useredit', {
+				userId: req.body.id,
+				userEmail: req.body.email,
+				userName: req.body.name,
+			})
+		})
+	}).catch(err => {
+		req.flash('danger', 'Internal Error')
+		res.render('app/useredit', {
+			userId: req.user.id,
+			userEmail: req.user.email,
+			userName: req.user.name,
 		})
 	})
 }
 
 module.exports.redirect = function (req, res) {
-	if (req.query.url) {
+	if (req.query.url && typeof req.query.url === 'string' && req.query.url.substring(0, 1) === '/') {
 		res.redirect(req.query.url)
 	} else {
 		res.send('invalid redirect url')
@@ -194,7 +266,7 @@ module.exports.redirect = function (req, res) {
 module.exports.calc = function (req, res) {
 	if (req.body.eqn) {
 		res.render('app/calc', {
-			output: mathjs.eval(req.body.eqn)
+			output: mathjs.evaluate(req.body.eqn)
 		})
 	} else {
 		res.render('app/calc', {
@@ -204,10 +276,17 @@ module.exports.calc = function (req, res) {
 }
 
 module.exports.listUsersAPI = function (req, res) {
-	db.User.findAll({}).then(users => {
+	db.User.findAll({
+		attributes: ['id', 'name', 'login', 'email']
+	}).then(users => {
 		res.status(200).json({
 			success: true,
 			users: users
+		})
+	}).catch(err => {
+		res.status(500).json({
+			success: false,
+			message: 'Internal Error'
 		})
 	})
 }
@@ -215,7 +294,11 @@ module.exports.listUsersAPI = function (req, res) {
 module.exports.bulkProductsLegacy = function (req,res){
 	// TODO: Deprecate this soon
 	if(req.files.products){
-		var products = serialize.unserialize(req.files.products.data.toString('utf8'))
+		try {
+			var products = serialize.parse(req.files.products.data.toString('utf8'))
+		} catch (e) {
+			return res.render('app/bulkproducts',{messages:{danger:'Invalid file'},legacy:true})
+		}
 		products.forEach( function (product) {
 			var newProduct = new db.Product()
 			newProduct.name = product.name
@@ -232,7 +315,7 @@ module.exports.bulkProductsLegacy = function (req,res){
 
 module.exports.bulkProducts =  function(req, res) {
 	if (req.files.products && req.files.products.mimetype=='text/xml'){
-		var products = libxmljs.parseXmlString(req.files.products.data.toString('utf8'), {noent:true,noblanks:true})
+		var products = libxmljs.parseXmlString(req.files.products.data.toString('utf8'), {noent:false,noblanks:true})
 		products.root().childNodes().forEach( product => {
 			var newProduct = new db.Product()
 			newProduct.name = product.childNodes()[0].text()
