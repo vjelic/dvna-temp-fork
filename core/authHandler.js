@@ -20,7 +20,7 @@ module.exports.forgotPw = function (req, res) {
 	if (req.body.login) {
 		db.User.find({
 			where: {
-				'login': req.body.login
+				'login': typeof req.body.login === 'string' ? req.body.login : ''
 			}
 		}).then(user => {
 			if (user) {
@@ -31,6 +31,9 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(function (err) {
+			req.flash('danger', "Invalid login username")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -41,8 +44,9 @@ module.exports.forgotPw = function (req, res) {
 module.exports.resetPw = function (req, res) {
 	if (req.query.login) {
 		db.User.find({
+			attributes: ['login'],
 			where: {
-				'login': req.query.login
+				'login': typeof req.query.login === 'string' ? req.query.login : ''
 			}
 		}).then(user => {
 			if (user) {
@@ -59,6 +63,9 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(function (err) {
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -70,6 +77,7 @@ module.exports.resetPwSubmit = function (req, res) {
 	if (req.body.password && req.body.cpassword && req.body.login && req.body.token) {
 		if (req.body.password == req.body.cpassword) {
 			db.User.find({
+				attributes: ['login', 'password'],
 				where: {
 					'login': req.body.login
 				}
