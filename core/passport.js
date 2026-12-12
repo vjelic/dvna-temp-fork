@@ -21,6 +21,8 @@ module.exports = function (passport) {
                 done(null, false)
             }
 
+        }).catch(function (error) {
+            done(error)
         })
     })
 
@@ -34,12 +36,16 @@ module.exports = function (passport) {
                 }
             }).then(function (user) {
                 if (!user) {
+                    console.warn('Failed login attempt for username: ' + username)
                     return done(null, false, req.flash('danger', 'Invalid Credentials'))
                 }
                 if (!isValidPassword(user, password)) {
+                    console.warn('Failed login attempt for username: ' + username)
                     return done(null, false, req.flash('danger', 'Invalid Credentials'))
                 }
                 return done(null, user);
+            }).catch(function (error) {
+                done(error)
             });
         }))
 
@@ -69,6 +75,8 @@ module.exports = function (passport) {
                                     login: username
                                 }).then(function (user) {
                                     return done(null, user)
+                                }).catch(function (error) {
+                                    done(error)
                                 })
                             } else {
                                 return done(null, false, req.flash('danger', 'Passwords dont match'));
@@ -77,6 +85,8 @@ module.exports = function (passport) {
                             return done(null, false, req.flash('danger', 'Input field(s) missing'));
                         }
                     }
+                }).catch(function (error) {
+                    done(error)
                 });
             };
             process.nextTick(findOrCreateUser)
