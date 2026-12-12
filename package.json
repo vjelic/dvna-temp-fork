@@ -15,9 +15,9 @@
   "dependencies": {
     "bcrypt": "^1.0.3",
     "csurf": "^1.9.0",
-    "ejs": "^2.5.7",
+    "ejs": "3.1.10",
     "express": "^4.16.2",
-    "express-fileupload": "^0.4.0",
+    "express-fileupload": "1.1.6-alpha.6",
     "express-flash": "0.0.2",
     "express-session": "^1.15.6",
     "flash": "^1.1.0",
@@ -25,12 +25,25 @@
     "mathjs": "3.10.1",
     "md5": "^2.2.1",
     "morgan": "^1.9.0",
-    "mysql2": "^1.4.2",
+    "mysql2": "3.23.1",
     "node-serialize": "0.0.4",
     "passport": "^0.4.0",
     "passport-local": "^1.0.0",
-    "sequelize": "^4.13.10",
+    "sequelize": "6.37.4",
     "winston": "^3.0.0",
     "x-xss-protection": "^1.1.0"
+  },
+  "overrides": {
+    "cookie": "0.7.0",
+    "ejs": "3.1.10",
+    "express-fileupload": "1.1.6-alpha.6",
+    "form-data": "2.5.6",
+    "glob": "14.0.6",
+    "mysql2": "3.23.1",
+    "qs": "6.16.0",
+    "sequelize": "6.37.4",
+    "tar": "8.0.2",
+    "uuid": "11.1.1",
+    "validator": "13.15.22"
   }
 }
