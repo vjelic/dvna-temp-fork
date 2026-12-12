@@ -18,7 +18,11 @@ module.exports.isNotAuthenticated = function (req, res, next) {
 
 module.exports.forgotPw = function (req, res) {
 	if (req.body.login) {
+		if (typeof req.body.login !== 'string') {
+			return res.status(400).json({ error: 'Invalid login parameter type' })
+		}
 		db.User.find({
+			attributes: ['login'],
 			where: {
 				'login': req.body.login
 			}
@@ -31,6 +35,10 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -40,7 +48,11 @@ module.exports.forgotPw = function (req, res) {
 
 module.exports.resetPw = function (req, res) {
 	if (req.query.login) {
+		if (typeof req.query.login !== 'string') {
+			return res.status(400).json({ error: 'Invalid login parameter type' })
+		}
 		db.User.find({
+			attributes: ['login'],
 			where: {
 				'login': req.query.login
 			}
@@ -59,6 +71,10 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -69,7 +85,11 @@ module.exports.resetPw = function (req, res) {
 module.exports.resetPwSubmit = function (req, res) {
 	if (req.body.password && req.body.cpassword && req.body.login && req.body.token) {
 		if (req.body.password == req.body.cpassword) {
+			if (typeof req.body.login !== 'string') {
+				return res.status(400).json({ error: 'Invalid login parameter type' })
+			}
 			db.User.find({
+				attributes: ['login'],
 				where: {
 					'login': req.body.login
 				}
@@ -80,6 +100,10 @@ module.exports.resetPwSubmit = function (req, res) {
 						user.save().then(function () {
 							req.flash('success', "Passowrd successfully reset")
 							res.redirect('/login')
+						}).catch(err => {
+							console.error(err)
+							req.flash('danger', "An error occurred")
+							res.redirect('/forgotpw')
 						})
 					} else {
 						req.flash('danger', "Invalid reset token")
@@ -89,6 +113,10 @@ module.exports.resetPwSubmit = function (req, res) {
 					req.flash('danger', "Invalid login username")
 					res.redirect('/forgotpw')
 				}
+			}).catch(err => {
+				console.error(err)
+				req.flash('danger', "An error occurred")
+				res.redirect('/forgotpw')
 			})
 		} else {
 			req.flash('danger', "Passowords do not match")
