@@ -1,6 +1,7 @@
 var db = require('../models')
 var bCrypt = require('bcrypt')
 var md5 = require('md5')
+const Op = db.Sequelize.Op
 
 module.exports.isAuthenticated = function (req, res, next) {
 	if (req.isAuthenticated()) {
@@ -17,10 +18,10 @@ module.exports.isNotAuthenticated = function (req, res, next) {
 }
 
 module.exports.forgotPw = function (req, res) {
-	if (req.body.login) {
-		db.User.find({
+	if (typeof req.body.login === 'string') {
+		db.User.findOne({
 			where: {
-				'login': req.body.login
+				'login': { [Op.eq]: req.body.login }
 			}
 		}).then(user => {
 			if (user) {
@@ -28,9 +29,12 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('info', 'Check email for reset link')
 				res.redirect('/login')
 			} else {
-				req.flash('danger', "Invalid login username")
-				res.redirect('/forgotpw')
+				req.flash('info', 'Check email for reset link')
+				res.redirect('/login')
 			}
+		}).catch(err => {
+			console.error(err)
+			res.status(500).send('An error occurred')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -39,10 +43,11 @@ module.exports.forgotPw = function (req, res) {
 }
 
 module.exports.resetPw = function (req, res) {
-	if (req.query.login) {
-		db.User.find({
+	if (typeof req.query.login === 'string' && req.query.login) {
+		db.User.findOne({
+			attributes: ['id', 'login'],
 			where: {
-				'login': req.query.login
+				'login': { [Op.eq]: req.query.login }
 			}
 		}).then(user => {
 			if (user) {
@@ -59,6 +64,9 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(err => {
+			console.error(err)
+			res.status(500).send('An error occurred')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -67,11 +75,12 @@ module.exports.resetPw = function (req, res) {
 }
 
 module.exports.resetPwSubmit = function (req, res) {
-	if (req.body.password && req.body.cpassword && req.body.login && req.body.token) {
+	if (req.body.password && req.body.cpassword && typeof req.body.login === 'string' && req.body.login && req.body.token) {
 		if (req.body.password == req.body.cpassword) {
-			db.User.find({
+			db.User.findOne({
+				attributes: ['id', 'login', 'password'],
 				where: {
-					'login': req.body.login
+					'login': { [Op.eq]: req.body.login }
 				}
 			}).then(user => {
 				if (user) {
@@ -80,6 +89,9 @@ module.exports.resetPwSubmit = function (req, res) {
 						user.save().then(function () {
 							req.flash('success', "Passowrd successfully reset")
 							res.redirect('/login')
+						}).catch(function (err) {
+							console.error(err)
+							res.status(500).send('An error occurred while resetting the password')
 						})
 					} else {
 						req.flash('danger', "Invalid reset token")
@@ -89,6 +101,9 @@ module.exports.resetPwSubmit = function (req, res) {
 					req.flash('danger', "Invalid login username")
 					res.redirect('/forgotpw')
 				}
+			}).catch(err => {
+				console.error(err)
+				res.status(500).send('An error occurred')
 			})
 		} else {
 			req.flash('danger', "Passowords do not match")
