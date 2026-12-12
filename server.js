@@ -5,10 +5,18 @@ var session = require('express-session')
 var ejs = require('ejs')
 var morgan = require('morgan')
 const fileUpload = require('express-fileupload');
+var xssProtection = require('x-xss-protection')()
 var config = require('./config/server')
 
 //Initialize Express
 var app = express()
+app.disable('x-powered-by')
+app.use(xssProtection)
+app.use(function securityHeaders(req, res, next) {
+  res.setHeader('X-Frame-Options', 'DENY')
+  res.setHeader('X-Content-Type-Options', 'nosniff')
+  next()
+})
 require('./core/passport')(passport)
 app.use(express.static('public'))
 app.set('view engine','ejs')
@@ -20,11 +28,14 @@ app.use(fileUpload());
 // app.set('trust proxy', 1) 
 
 // Intialize Session
+if (!process.env.SESSION_SECRET) {
+  throw new Error('Missing required environment variable: SESSION_SECRET')
+}
 app.use(session({
-  secret: 'keyboard cat',
+  secret: process.env.SESSION_SECRET,
   resave: true,
   saveUninitialized: true,
-  cookie: { secure: false }
+  cookie: { secure: (process.env.NODE_ENV === 'production'), httpOnly: true }
 }))
 
 // Initialize Passport
