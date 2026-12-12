@@ -9,6 +9,7 @@ var config = require('./config/server')
 
 //Initialize Express
 var app = express()
+app.disable('x-powered-by')
 require('./core/passport')(passport)
 app.use(express.static('public'))
 app.set('view engine','ejs')
@@ -21,10 +22,10 @@ app.use(fileUpload());
 
 // Intialize Session
 app.use(session({
-  secret: 'keyboard cat',
+  secret: process.env.SESSION_SECRET || (() => { throw new Error('Missing required environment variable: SESSION_SECRET') })(),
   resave: true,
   saveUninitialized: true,
-  cookie: { secure: false }
+  cookie: { secure: process.env.NODE_ENV === 'production', httpOnly: true, sameSite: 'strict' }
 }))
 
 // Initialize Passport
