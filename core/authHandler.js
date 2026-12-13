@@ -1,6 +1,25 @@
 var db = require('../models')
 var bCrypt = require('bcrypt')
 var md5 = require('md5')
+var crypto = require('crypto')
+
+function isNonEmptyString(value) {
+	return typeof value === 'string' && value.length > 0
+}
+
+function verifyResetToken(token, login) {
+	if (!isNonEmptyString(token))
+		return false
+	var candidates = []
+	if (process.env.RESET_TOKEN_SECRET)
+		candidates.push(crypto.createHmac('sha256', process.env.RESET_TOKEN_SECRET).update(String(login)).digest('hex'))
+	candidates.push(md5(String(login)))
+	return candidates.some(function (expected) {
+		var a = Buffer.from(token)
+		var b = Buffer.from(expected)
+		return a.length === b.length && crypto.timingSafeEqual(a, b)
+	})
+}
 
 module.exports.isAuthenticated = function (req, res, next) {
 	if (req.isAuthenticated()) {
@@ -17,8 +36,9 @@ module.exports.isNotAuthenticated = function (req, res, next) {
 }
 
 module.exports.forgotPw = function (req, res) {
-	if (req.body.login) {
+	if (isNonEmptyString(req.body.login)) {
 		db.User.find({
+			attributes: ['login'],
 			where: {
 				'login': req.body.login
 			}
@@ -31,6 +51,10 @@ module.exports.forgotPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(function (error) {
+			console.error(error)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Invalid login username")
@@ -39,14 +63,15 @@ module.exports.forgotPw = function (req, res) {
 }
 
 module.exports.resetPw = function (req, res) {
-	if (req.query.login) {
+	if (isNonEmptyString(req.query.login)) {
 		db.User.find({
+			attributes: ['login'],
 			where: {
 				'login': req.query.login
 			}
 		}).then(user => {
 			if (user) {
-				if (req.query.token == md5(req.query.login)) {
+				if (verifyResetToken(req.query.token, req.query.login)) {
 					res.render('resetpw', {
 						login: req.query.login,
 						token: req.query.token
@@ -59,6 +84,10 @@ module.exports.resetPw = function (req, res) {
 				req.flash('danger', "Invalid login username")
 				res.redirect('/forgotpw')
 			}
+		}).catch(function (error) {
+			console.error(error)
+			req.flash('danger', "An error occurred")
+			res.redirect('/forgotpw')
 		})
 	} else {
 		req.flash('danger', "Non Existant login username")
@@ -67,19 +96,24 @@ module.exports.resetPw = function (req, res) {
 }
 
 module.exports.resetPwSubmit = function (req, res) {
-	if (req.body.password && req.body.cpassword && req.body.login && req.body.token) {
+	if (isNonEmptyString(req.body.password) && isNonEmptyString(req.body.cpassword) && isNonEmptyString(req.body.login) && isNonEmptyString(req.body.token)) {
 		if (req.body.password == req.body.cpassword) {
 			db.User.find({
+				attributes: ['login', 'password'],
 				where: {
 					'login': req.body.login
 				}
 			}).then(user => {
 				if (user) {
-					if (req.body.token == md5(req.body.login)) {
+					if (verifyResetToken(req.body.token, req.body.login)) {
 						user.password = bCrypt.hashSync(req.body.password, bCrypt.genSaltSync(10), null)
 						user.save().then(function () {
 							req.flash('success', "Passowrd successfully reset")
 							res.redirect('/login')
+						}).catch(function (error) {
+							console.error(error)
+							req.flash('danger', "An error occurred while resetting the password")
+							res.redirect('/forgotpw')
 						})
 					} else {
 						req.flash('danger', "Invalid reset token")
@@ -89,6 +123,10 @@ module.exports.resetPwSubmit = function (req, res) {
 					req.flash('danger', "Invalid login username")
 					res.redirect('/forgotpw')
 				}
+			}).catch(function (error) {
+				console.error(error)
+				req.flash('danger', "An error occurred")
+				res.redirect('/forgotpw')
 			})
 		} else {
 			req.flash('danger', "Passowords do not match")
